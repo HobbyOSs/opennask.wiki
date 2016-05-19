@@ -30,8 +30,10 @@ entry:
 bcd0 7c00
 
 // MOV DS,AX
+// 8E /r | MOV Sreg,r/m16** | Move r/m16 to segment register
 d88e
 // MOV ES,AX
+// 8E /r | MOV Sreg,r/m16** | Move r/m16 to segment register
 c08e
 
 // ここから先は別の部分にジャンプする
