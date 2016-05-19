@@ -29,6 +29,12 @@ entry:
 // B8+r ??? 7c00はわかるんだが
 bcd0 7c00
 
-// 
-d88e c08e 74be 8a7c
+// MOV DS,AX
+d88e
+// MOV ES,AX
+c08e
+
+// ここから先は別の部分にジャンプする
+// MOV SI,msg
+74be 8a7c
 ```
