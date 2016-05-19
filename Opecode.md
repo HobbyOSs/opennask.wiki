@@ -11,6 +11,11 @@ entry:
 ```
 
 * バイナリをダンプして腑分けしてみる
+
+[X86 Opcode and Instruction Reference Home](http://ref.x86asm.net/coder32.html)
+
+↑お役立ちツール
+
 ```
 // 初っ端からやってくれる、なんらかの省略記法だろうか？
 // MOV AX,0
