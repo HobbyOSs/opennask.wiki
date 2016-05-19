@@ -43,3 +43,15 @@ c08e
 // MOV SI,msg
 74be 8a7c
 ```
+
+* AXになにも詰めずにダンプしてみた結果
+```
+; MOV SS,AX
+d08e
+; MOV CS,AX
+c88e
+; MOV DS,AX
+d88e
+; MOV ES,AX
+c08e
+```
