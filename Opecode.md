@@ -46,10 +46,26 @@ c08e
 
 * AXになにも詰めずにダンプしてみた結果
 
-* ModR/Mバイトの解釈のしかた
-[xx,xxx,xxx] -> mod,reg&opecode,r/m
+* ModR/Mバイトの解釈
+
+[ModR/M](http://www.wdic.org/w/SCI/ModR/M)
+
+* modは、次のようにr/mの用途を切り替える。
+```
+mod=00: [レジスター+レジスター]
+mod=01: [レジスター+disp8]
+mod=10: [レジスター+disp16/32]
+mod=11: レジスター
+```
 
 ```
+; ModR/Mバイトの解釈のしかた
+; [xx,xxx,xxx] -> mod,reg&opecode,r/m
+
+今回はすべて
+☆ mod=11: レジスター
+
+
 ; MOV SS,AX
 ; [d0 = 11/010/000]
 d08e
