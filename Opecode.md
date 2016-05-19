@@ -49,6 +49,7 @@ c08e
 * ModR/Mバイトの解釈
 
 [ModR/M](http://www.wdic.org/w/SCI/ModR/M)
+[80x86 Opcodes](https://courses.engr.illinois.edu/ece390/resources/opcodes.html)
 
 * modは、次のようにr/mの用途を切り替える。
 ```
@@ -65,6 +66,14 @@ mod=11: レジスター
 今回はすべて
 ☆ mod=11: レジスター指定
 ☆ r/m=000: AL/AX/EAXを指定されたとCPUに解釈させる
+☆ opecode: 以下のように定められているらしい（誰が決めた？）
+sss : Segment Register 
+000 : ES 
+001 : CS 
+010 : SS 
+011 : DS 
+100 : FS (Only 386+)
+101 : GS (Only 386+)
 
 ; MOV SS,AX
 ; [d0 = 11/010/000] ... 010 => 
