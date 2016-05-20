@@ -15,7 +15,7 @@
 00000050: b800 008e d0bc 007c 8ed8 8ec0 be74 7c8a  .......|.....t|.
 ```
 
-`eb`から`b8`までのオフセット値は`4e` ?
+`eb`から`b8`までのオフセット値は`0x4e: 78` ?
 
 * [JMP命令（Jump）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/JMP.html)
 ```
