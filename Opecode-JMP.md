@@ -20,7 +20,7 @@
 
 * `eb`から`b8`までのオフセット値は`0x4e: 78` ?
 * `offset = destination - source   + sizeof(opcode)`
-* `4e     = 00000050    - 00000001 + 1`
+* `4e     = 0x50 - 0x00 - 2`
 
 | Index         | What          |
 | ------------- |:-------------:|
