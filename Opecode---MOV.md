@@ -6,9 +6,9 @@
 entry:
 		MOV		AX,0      ; b80000    ; opennask実装済み
 		MOV		SS,AX     ; 8ed0      ; opennask実装済み
-		MOV		SP,0x7c00 ; bc007c    ; 
-		MOV		DS,AX     ; 8ed8      ; 
-		MOV		ES,AX     ; 8ec0      ; 
+		MOV		SP,0x7c00 ; bc007c    ; opennask実装済み
+		MOV		DS,AX     ; 8ed8      ; opennask実装済み
+		MOV		ES,AX     ; 8ec0      ; opennask実装済み
 		MOV		SI,msg    ; 
 ```
 
