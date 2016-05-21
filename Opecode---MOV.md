@@ -13,11 +13,6 @@ entry:
 ```
 
 ```
-// 初っ端からやってくれる、なんらかの省略記法だろうか？
-// MOV AX,0
-// [0 = 00000000]
-00b8
-
 // MOV SS,AX
 // 8E /r | MOV Sreg,r/m16** | Move r/m16 to segment register
 8e00
@@ -34,13 +29,7 @@ d88e
 // 8E /r | MOV Sreg,r/m16** | Move r/m16 to segment register
 // [c0 = 11000000]
 c08e
-
-// ここから先は別の部分にジャンプする
-// MOV SI,msg
-74be 8a7c
 ```
-
-* AXになにも詰めずにダンプしてみた結果
 
 * ModR/Mバイトの解釈
 
