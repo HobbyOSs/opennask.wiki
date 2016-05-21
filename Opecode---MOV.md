@@ -1,20 +1,16 @@
-* ここの部分をwineでオリジナルのnaskを使って実行してみる
-
-```
-entry:
-		MOV		AX,0			; レジスタ初期化
-		MOV		SS,AX
-		MOV		SP,0x7c00
-		MOV		DS,AX
-		MOV		ES,AX
-		MOV		SI,msg
-```
-
 * バイナリをダンプして腑分けしてみる
-
 [X86 Opcode and Instruction Reference Home](http://ref.x86asm.net/coder32.html)
 
-↑お役立ちツール
+```
+; アセンブラと機械語へ変換後のバイナリを示す
+entry:
+		MOV		AX,0      ; b800 008e
+		MOV		SS,AX     ; 
+		MOV		SP,0x7c00 ; d0bc 007c
+		MOV		DS,AX     ; 8ed8
+		MOV		ES,AX     ; 8ec0
+		MOV		SI,msg    ; 
+```
 
 ```
 // 初っ端からやってくれる、なんらかの省略記法だろうか？
