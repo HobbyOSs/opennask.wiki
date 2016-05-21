@@ -4,11 +4,11 @@
 ```
 ; アセンブラと機械語へ変換後のバイナリを示す
 entry:
-		MOV		AX,0      ; b800
-		MOV		SS,AX     ; 008e
-		MOV		SP,0x7c00 ; d0bc 007c
-		MOV		DS,AX     ; 8ed8
-		MOV		ES,AX     ; 8ec0
+		MOV		AX,0      ; b800      ; opennask実装済み
+		MOV		SS,AX     ; 008e      ; 
+		MOV		SP,0x7c00 ; d0bc 007c ; 
+		MOV		DS,AX     ; 8ed8      ; 
+		MOV		ES,AX     ; 8ec0      ; 
 		MOV		SI,msg    ; 
 ```
 
