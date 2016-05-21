@@ -60,6 +60,16 @@ sss : Segment Register
 100 : FS (Only 386+)
 101 : GS (Only 386+)
 
+rrr : W=0 : W=1 : reg32 
+000 : AL : AX : EAX 
+001 : CL : CX : ECX 
+010 : DL : DX : EDX 
+011 : BL : BX : EBX 
+100 : AH : SP : ESP 
+101 : CH : BP : EBP 
+110 : DH : SI : ESI 
+111 : BH : DI : EDI 
+
 ; MOV SS,AX
 ; [d0 = 11/010/000] ... 010 => 
 d08e
