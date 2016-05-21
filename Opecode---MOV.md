@@ -9,7 +9,7 @@ entry:
 		MOV		SP,0x7c00 ; bc007c    ; opennask実装済み
 		MOV		DS,AX     ; 8ed8      ; opennask実装済み
 		MOV		ES,AX     ; 8ec0      ; opennask実装済み
-		MOV		SI,msg    ; 
+		MOV		SI,msg    ; be747c
 ```
 
 * ModR/Mバイトの解釈
@@ -71,3 +71,18 @@ c08e
 ; MOV Reg,Imm
 ; 1011wrrr
 ```
+
+* offsetのMOV
+
+これだけかなり特殊
+[FASM vc MASM trasnlation problem in mov si, offset msg](http://stackoverflow.com/questions/2978998/fasm-vc-masm-trasnlation-problem-in-mov-si-offset-msg)
+
+```
+; be: SIに対してMOVするニーモニック
+; 74: このMOV命令からラベルまでの距離
+; 7c: 一番上で定めたこのプログラムのロードポイント
+MOV		SI,msg    ; be747c
+```
+
+
+
