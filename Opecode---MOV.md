@@ -4,9 +4,9 @@
 ```
 ; アセンブラと機械語へ変換後のバイナリを示す
 entry:
-		MOV		AX,0      ; b800      ; opennask実装済み
-		MOV		SS,AX     ; 008e      ; opennask実装済み…何かズルしとる、とりあえず今は 8ed0でいいでしょ
-		MOV		SP,0x7c00 ; d0bc 007c ; 
+		MOV		AX,0      ; b80000    ; opennask実装済み
+		MOV		SS,AX     ; 8ed0      ; opennask実装済み…何かズルしとる、とりあえず今は 8ed0でいいでしょ
+		MOV		SP,0x7c00 ; bc007c    ; 
 		MOV		DS,AX     ; 8ed8      ; 
 		MOV		ES,AX     ; 8ec0      ; 
 		MOV		SI,msg    ; 
