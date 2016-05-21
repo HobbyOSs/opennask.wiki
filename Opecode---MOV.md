@@ -12,25 +12,6 @@ entry:
 		MOV		SI,msg    ; 
 ```
 
-```
-// MOV SS,AX
-// 8E /r | MOV Sreg,r/m16** | Move r/m16 to segment register
-8e00
-
-// MOV SP,0x7c00
-// B8+r ??? 7c00はわかるんだが
-bcd0 7c00
-
-// MOV DS,AX
-// 8E /r | MOV Sreg,r/m16** | Move r/m16 to segment register
-// [d8 = 11011000]
-d88e
-// MOV ES,AX
-// 8E /r | MOV Sreg,r/m16** | Move r/m16 to segment register
-// [c0 = 11000000]
-c08e
-```
-
 * ModR/Mバイトの解釈
 
 [ModR/M](http://www.wdic.org/w/SCI/ModR/M)
