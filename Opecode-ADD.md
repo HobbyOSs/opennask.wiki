@@ -22,5 +22,7 @@
 
 * 例
 ```
-	INT	0x10	; cd10 ; 
+putloop:
+        MOV     AL,[SI]   ; 8a04      ;
+        ADD     SI,1      ; 83c601    ; SIに1を足す
 ```
