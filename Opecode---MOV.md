@@ -9,7 +9,17 @@ entry:
 		MOV		SP,0x7c00 ; bc007c    ; opennask実装済み
 		MOV		DS,AX     ; 8ed8      ; opennask実装済み
 		MOV		ES,AX     ; 8ec0      ; opennask実装済み
-		MOV		SI,msg    ; be747c
+		MOV		SI,msg    ; be747c    ; 実装中…
+
+putloop:
+		MOV		AL,[SI]   ; 8a04      ;
+		ADD		SI,1      ; 83c601    ; SIに1を足す
+		CMP		AL,0      ; 3c00      ; 0x3C ib   | CMP AL, imm8 | imm8をALと比較します
+		JE		fin       ; 7409      ; 0x74 0xCB | JE rel8      | 等しい場合ショートジャンプします
+		MOV		AH,0x0e	  ; b40e      ;
+		MOV		BX,15     ; bb0f00    ;
+		INT		0x10      ; cd10      ; ビデオBIOS呼び出し
+		JMP		putloop   ; eb...
 ```
 
 * ModR/Mバイトの解釈
