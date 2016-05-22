@@ -2,6 +2,13 @@
 
 結構複雑
 
+* [符号拡張](https://ja.wikipedia.org/wiki/%E7%AC%A6%E5%8F%B7%E6%8B%A1%E5%BC%B5)
+```
+符号拡張(ふごうかくちょう、Sign extension)とは、
+符号付の数値を表現するビット列が格納領域のビット幅より短い場合に、
+隙間を適切に埋めることによって数値としての同一性を維持する手法である。
+```
+
 ```
 0x04 ib		ADD AL, imm8		imm8をALに加算する
 0x05 iw		ADD AX, imm16		imm16をAXに加算する
