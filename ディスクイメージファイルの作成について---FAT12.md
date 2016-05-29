@@ -1,4 +1,15 @@
+OS自作をする際には、フロッピーディスクに情報を書き込むのが常道らしい（他の形式は面倒だから？）。  
+そこで、FAT12のディスクイメージファイルを作る必要が出てくる。
+
+**FAT12の仕様**
+
+[FATファイル・システム仕様書 by Microsoft (FATの理解・実装に必要な唯一のリファレンス)](http://www.microsoft.com/whdc/system/platform/firmware/fatgen.mspx)  
+[FATファイル・システム概要 (↑を読むためのガイド)](http://elm-chan.org/docs/fat.html)  
+
 **FAT12のファイル構造を作成できるライブラリ**
 
-* [FatFs](FatFs)
-* [fatlib](fatlib)
+* [FatFs](FatFs)  
+とてもよくできたライブラリ。FATボリュームを作成できる（←これがほしい）。
+
+* [fatlib](fatlib)  
+小さなC言語製のライブラリ。FATボリュームの読み込みには強いが、作成はできない。
