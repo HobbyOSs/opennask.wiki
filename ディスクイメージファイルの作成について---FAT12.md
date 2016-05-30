@@ -29,6 +29,10 @@ Linux上ならば普通はこのコマンドを使用するだろう（その場
 [Loopback Device](http://wiki.osdev.org/Loopback_Device)
 
 ```
+$ mkdosfs -C -F 12 ./floppy.img 2880
+```
+
+```
 Floppy Disk Images With FAT12
 The steps mentioned below will be useful for the BrokenThorn Entertainment tutorials
 Create an empty image.
