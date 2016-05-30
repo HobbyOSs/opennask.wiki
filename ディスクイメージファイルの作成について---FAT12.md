@@ -24,6 +24,27 @@ Linux上ならば普通はこのコマンドを使用するだろう（その場
 * [mkdosfs](http://www1.mager.org/mkdosfs/)  
 とりあえずこれを使えば新規で指定したファイルを作成できそうである。
 
+**ddとmkfs**
+
+[Loopback Device](http://wiki.osdev.org/Loopback_Device)
+
+```
+Floppy Disk Images With FAT12
+The steps mentioned below will be useful for the BrokenThorn Entertainment tutorials
+Create an empty image.
+$ dd if=/dev/zero of=floppy.img bs=512 count=2880
+Set it up for mounting.
+$ losetup /dev/loop0 floppy.img
+Format it to FAT12.
+$ mkdosfs -F 12 /dev/loop0
+Mount!
+$ mount /dev/loop0 /mnt -t msdos -o "fat=12"
+Unmount
+$ umount /mnt
+Destroy loopback device
+$ losetup -d /dev/loop0
+```
+
 **osaskとの関係**
 
 河合氏は、ここにおいても独自ツールを作っており、それを使用せずにこの問題をクリアするのが肝要だと言える。
