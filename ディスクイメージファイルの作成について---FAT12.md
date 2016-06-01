@@ -30,6 +30,7 @@ Linux上ならば普通はこのコマンドを使用するだろう（その場
 
 ```
 $ mkdosfs -C -F 12 ./floppy.img 2880
+$ mkdosfs -C -F 12 -s 128 -S 512 ./floppy.img 2880
 ```
 
 ```
