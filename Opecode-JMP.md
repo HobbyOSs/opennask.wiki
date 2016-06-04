@@ -39,7 +39,11 @@
 * 実装メモ
 
 ```
-               // label: (label_dstと呼ぶ)
-               // 1) label_dstの位置を記録する → label_dst_stack
-               // 2) 同名のlabel_srcが保存されていれば、オフセット値を計算して終了
+     // label: (label_dstと呼ぶ)
+     // 1) label_dstの位置を記録する → label_dst_stack
+     // 2) 同名のlabel_srcが保存されていれば、オフセット値を計算して終了
+
+     // OPECODE label (label_srcと呼ぶ)
+     // 1) 同名のlabel_dstが保存されていれば、オフセット値を計算して終了
+     // 2) 同名のlabel_dstが保存されていなければ、label_srcの位置を保存する → label_src_stack
 ```
