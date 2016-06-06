@@ -7,6 +7,7 @@ Welcome to the opennask wiki!
 * [Opecode JC](Opecode-JC)
 * [Opecode JE](Opecode-JE)
 * [Opecode JMP](Opecode-JMP)
+* [Opecode JNC](Opecode-JNC)
 * [Opecode HLT](Opecode-HLT)
 * [Opecode INT](Opecode-INT)
 
