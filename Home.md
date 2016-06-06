@@ -3,6 +3,7 @@ Welcome to the opennask wiki!
 ## アセンブラ
 
 * [Opecode MOV](Opecode---MOV)
+* [Opecode JAE](Opecode-JAE)
 * [Opecode JC](Opecode-JC)
 * [Opecode JE](Opecode-JE)
 * [Opecode JMP](Opecode-JMP)
