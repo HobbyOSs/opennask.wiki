@@ -1,0 +1,6 @@
+* [Jcc命令（Jump If Condition Is Met）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/Jcc.html)
+
+* 例
+```
+	JBE		readloop		; CL <= 18 だったらreadloopへ
+```
