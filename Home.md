@@ -10,6 +10,7 @@ Welcome to the opennask wiki!
 * [Opecode JNC](Opecode-JNC)
 * [Opecode HLT](Opecode-HLT)
 * [Opecode INT](Opecode-INT)
+* [Opecode CMP](Opecode-CMP)
 
 ## アセンブラ解析
 * [２日目のアセンブラをダンプ](%EF%BC%92%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97)
