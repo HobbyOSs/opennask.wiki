@@ -17,9 +17,15 @@
 0x3B /r		CMP r32, r/m32		r/m32をr32と比較します
 ```
 
-* 例
+* 例１
 ```
         CMP     AL,0      ; 3c00      ; 0x3C ib   | CMP AL, imm8 | imm8をALと比較します
 ```
 
 例の場合、EFLAGSレジスタのフラグのうち、`ZF`が結果に従って設定される。
+
+* 例２
+```
+CMP     SI,5            ; 83fe05 ; imm8をr/m16と比較 or imm8をr/m32と比較します
+CMP     CL,18           ; 80f912 ; imm8をr/m8と比較  or imm32をr/m32と比較
+```
