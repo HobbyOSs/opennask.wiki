@@ -26,6 +26,9 @@
 
 * 例２
 ```
-CMP     SI,5            ; 83fe05 ; imm8をr/m16と比較 or imm8をr/m32と比較します
-CMP     CL,18           ; 80f912 ; imm8をr/m8と比較  or imm32をr/m32と比較
+// SI == 16bit
+CMP     SI,5            ; 83fe05 ; imm8をr/m16と比較
+
+// CL == 8bit
+CMP     CL,18           ; 80f912 ; imm8をr/m8と比較
 ```
