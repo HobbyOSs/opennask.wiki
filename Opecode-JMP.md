@@ -49,9 +49,10 @@
 ```
 
 * `harib00f` でも同じような問題
-  * `eb`から`b8`までのオフセット値は`0x4e: 78` ?
   * `offset = destination - source   + sizeof(opcode)`
   * `4e     = 0x50 - 0x00 - 2`
 
 
-  * 起点: `ORG 0x7c00`
+  * 始点(source): `ORG 0x7c00`
+  * 終点(destination): `JMP 0xc200`
+  * `offset: 0x4555` = `dst: 0xc200` - `src: 0x7c00` + `α`
