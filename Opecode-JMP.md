@@ -49,10 +49,7 @@
 ```
 
 * `harib00f` でも同じような問題
-  * `offset = destination - source   + sizeof(opcode)`
-  * `4e     = 0x50 - 0x00 - 2`
 
-
-  * 始点(source): `ORG 0x7c00`
-  * 終点(destination): `JMP 0xc200`
+始点(source): `ORG 0x7c00`
+終点(destination): `JMP 0xc200`
   * `offset: 0x4555` = `dst: 0xc200` - `src: 0x7c00` - `0xAB`
