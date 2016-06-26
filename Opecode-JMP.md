@@ -47,3 +47,11 @@
      // 1) 同名のlabel_dstが保存されていれば、オフセット値を計算して終了
      // 2) 同名のlabel_dstが保存されていなければ、label_srcの位置を保存する → label_src_stack
 ```
+
+* `harib00f` でも同じような問題
+  * `eb`から`b8`までのオフセット値は`0x4e: 78` ?
+  * `offset = destination - source   + sizeof(opcode)`
+  * `4e     = 0x50 - 0x00 - 2`
+
+
+  * 起点: `ORG 0x7c00`
