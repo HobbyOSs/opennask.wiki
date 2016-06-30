@@ -13,6 +13,8 @@ Welcome to the opennask wiki!
 * [Opecode CMP](Opecode-CMP)
 
 ## アセンブラ解析
+
+* [80x86 Opcodes](https://courses.engr.illinois.edu/ece390/resources/opcodes.html)
 * [２日目のアセンブラをダンプ](%EF%BC%92%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97)
 * [３日目のアセンブラをダンプ（前編）](%EF%BC%93%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97%EF%BC%88%E5%89%8D%E7%B7%A8%EF%BC%89)
 * [３日目のアセンブラをダンプ（後編）](%EF%BC%93%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97%EF%BC%88%E5%BE%8C%E7%B7%A8%EF%BC%89)
