@@ -1,0 +1,8 @@
+* [CALL命令（Call Procedure）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/CALL.html)
+
+またJMP系の命令。めんどくせー。
+
+```
+0xE8 cw | CALL rel16
+0xE8 cd | CALL rel32
+```
