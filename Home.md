@@ -22,3 +22,24 @@ Welcome to the opennask wiki!
 ## FAT12
 
 * [ディスクイメージファイルの作成について FAT12](%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6---FAT12)
+
+## Cyber Bird x86　OS自作入門
+
+OS自作入門のコードをLinux上で実現している。levelfour氏は、アセンブラにGASを使用している点が私と違うようだ。
+
+* [OS自作入門 onLinux 1日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=4#entry7)
+* [OS自作入門 onLinux 2日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=3#entry9)
+* [OS自作入門 onLinux 3日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=3#entry10)
+
+
+
+
+
+
+
+
+
+
+
+
+
