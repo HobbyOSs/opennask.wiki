@@ -48,7 +48,13 @@ OS自作入門のコードをLinux上で実現している。levelfour氏は、�
 * [OS自作入門 onLinux 8日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=2#entry26)
 * [OS自作入門 onLinux 9日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=2#entry31)
 * [OS自作入門 onLinux 10日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=1#entry32)
-
+* [OS自作入門 onLinux 11日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=1#entry35)
+* [OS自作入門 onLinux 12日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=1#entry38)
+* [OS自作入門 onLinux 13日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=1#entry40)
+* [OS自作入門 onLinux 14日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=1#entry43)
+* [OS自作入門 onLinux 15日目]()
+* [OS自作入門 onLinux 16日目]()
+* [OS自作入門 onLinux 17日目]()
 
 
 
