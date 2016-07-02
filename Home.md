@@ -41,7 +41,13 @@ OS自作入門のコードをLinux上で実現している。levelfour氏は、�
 * [OS自作入門 onLinux 1日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=4#entry7)
 * [OS自作入門 onLinux 2日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=3#entry9)
 * [OS自作入門 onLinux 3日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=3#entry10)
-
+* [OS自作入門 onLinux 4日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=3#entry12)
+* [OS自作入門 onLinux 5日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=3#entry14)
+* [OS自作入門 onLinux 6日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=2#entry22)
+* [OS自作入門 onLinux 7日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=2#entry23)
+* [OS自作入門 onLinux 8日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=2#entry26)
+* [OS自作入門 onLinux 9日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=2#entry31)
+* [OS自作入門 onLinux 10日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=1#entry32)
 
 
 
