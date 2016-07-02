@@ -27,6 +27,17 @@ Welcome to the opennask wiki!
 
 OS自作入門のコードをLinux上で実現している。levelfour氏は、アセンブラにGASを使用している点が私と違うようだ。
 
+```
+この本自体については賛否両論あるのですが、やはりこれほど単純にOSの作り方が
+説明された本はないと思います。
+
+反面C言語やアセンブリ言語についての説明が不適当な箇所が
+見られたりするということもあります。この本だけでOSが作れるかというと、
+「ノー」と言わざるを得ません。
+```
+
+その通りと言わざるを得ない。
+
 * [OS自作入門 onLinux 1日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=4#entry7)
 * [OS自作入門 onLinux 2日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=3#entry9)
 * [OS自作入門 onLinux 3日目](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/?pageNo=3#entry10)
