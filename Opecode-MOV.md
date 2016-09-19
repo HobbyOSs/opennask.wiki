@@ -94,5 +94,19 @@ c08e
 MOV		SI,msg    ; be747c
 ```
 
+* MOV（Move to/from Control Registers）命令
+
+なんか特殊な命令を実行するのに必要
+
+```
+0x0F 0x22 /r	MOV CR0, r32	r32をCR0に転送します
+0x0F 0x22 /r	MOV CR2, r32	r32をCR2に転送します
+0x0F 0x22 /r	MOV CR3, r32	r32をCR3に転送します
+0x0F 0x22 /r	MOV CR4, r32	r32をCR4に転送します
+0x0F 0x20 /r	MOV r32, CR0	CR0をr32に転送します
+0x0F 0x20 /r	MOV r32, CR2	CR2をr32に転送します
+0x0F 0x20 /r	MOV r32, CR3	CR3をr32に転送します
+0x0F 0x20 /r	MOV r32, CR4	CR4をr32に転送します
+```
 
 
