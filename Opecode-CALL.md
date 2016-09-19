@@ -6,3 +6,5 @@
 0xE8 cw | CALL rel16
 0xE8 cd | CALL rel32
 ```
+
+ジャンプ先の表現が`cw`と`cd`なので、WORD/DWORDサイズで格納しないといけない。これがたぶんJMPと違う。
