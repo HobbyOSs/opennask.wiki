@@ -1,0 +1,1 @@
+[OR命令（Logical Inclusive OR）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/OR.html)
