@@ -8,8 +8,11 @@
 
 * 例
 ```
-
-LGDT    [GDTR0]         ; 0f01162ac3
+0x0f01: ニーモニック
+0x16  : Mod/RM
+0x2ac3: [GDTR0]
+---
+LGDT    [GDTR0]
 
 [mod] 00 :
 [reg] 010: /2
