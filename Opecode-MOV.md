@@ -1,27 +1,6 @@
 * バイナリをダンプして腑分けしてみる
 [X86 Opcode and Instruction Reference Home](http://ref.x86asm.net/coder32.html)
 
-```
-; アセンブラと機械語へ変換後のバイナリを示す
-entry:
-		MOV		AX,0      ; b80000    ; opennask実装済み
-		MOV		SS,AX     ; 8ed0      ; opennask実装済み
-		MOV		SP,0x7c00 ; bc007c    ; opennask実装済み
-		MOV		DS,AX     ; 8ed8      ; opennask実装済み
-		MOV		ES,AX     ; 8ec0      ; opennask実装済み
-		MOV		SI,msg    ; be747c    ; 実装中…
-
-putloop:
-		MOV		AL,[SI]   ; 8a04      ;
-		ADD		SI,1      ; 83c601    ; SIに1を足す
-		CMP		AL,0      ; 3c00      ; 0x3C ib   | CMP AL, imm8 | imm8をALと比較します
-		JE		fin       ; 7409      ; 0x74 0xCB | JE rel8      | 等しい場合ショートジャンプします
-		MOV		AH,0x0e	  ; b40e      ;
-		MOV		BX,15     ; bb0f00    ;
-		INT		0x10      ; cd10      ; ビデオBIOS呼び出し
-		JMP		putloop   ; eb...
-```
-
 * ModR/Mバイトの解釈
 
 [ModR/M](http://www.wdic.org/w/SCI/ModR/M)
@@ -80,6 +59,13 @@ c08e
 ; MOV SP,0x7c00
 ; MOV Reg,Imm
 ; 1011wrrr
+```
+
+* +rb、+rw,+rd
+
+```
+        MOV     ESI,bootpack    ; 66be30c30000 <-- ここ修正する
+        MOV     EDI,BOTPAK      ; 66bf00002800
 ```
 
 * offsetのMOV
