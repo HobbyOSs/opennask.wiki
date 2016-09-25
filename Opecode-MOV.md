@@ -63,6 +63,19 @@ c08e
 
 * +rb、+rw,+rd
 
+[MOV命令（imm→r）](http://d.hatena.ne.jp/yz2cm/20130601/1370078834)
+
+    * +rb、+rw,+rdとありますが、これは、転送先レジスタに応じて、オペコードに以下の値を加算した値が、実際のオペコードになることを意味します。例えば、EBXレジスタに対するMOV命令は、0xB8+3=「0xBB」になります。
+
+```
+rb	rw	rd
+AL = 0	AX = 0	EAX = 0
+CL = 1	CX = 1	ECX = 1
+DL = 2	DX = 2	EDX = 2
+BL = 3	BX = 3	EBX = 3
+```
+
+
 ```
         MOV     ESI,bootpack    ; 66be30c30000 <-- ここ修正する
         MOV     EDI,BOTPAK      ; 66bf00002800
