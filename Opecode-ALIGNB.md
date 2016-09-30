@@ -15,3 +15,5 @@ NULLはデータのアラインメントの区切りの中に入る。
 XはALIGN疑似命令が参照されるデフォルトのアラインメント空間以上には大きくできない。
 それはデフォルトのアラインメント空間以下の大きさでなければならない
 ```
+
+* [4.11.12 ALIGN and ALIGNB: Data Alignment](http://www.nasm.us/doc/nasmdoc4.html#section-4.11.12)
