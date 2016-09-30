@@ -1,5 +1,7 @@
 これはデータの[境界調整（バウンダリー合わせ）](http://www.arteceed.net/?p=797)のために使われる
 
+* [２．アラインメントは何か？](http://www5d.biglobe.ne.jp/~noocyte/Programming/Alignment.html#WhatIsAlignment)
+
 * ALIGNB
   * [tools/nask - hrb-wiki](http://hrb.osask.jp/wiki/?tools/nask)
 
