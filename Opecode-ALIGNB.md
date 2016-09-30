@@ -18,7 +18,8 @@ XはALIGN疑似命令が参照されるデフォルトのアラインメント�
 
 * [4.11.12 ALIGN and ALIGNB: Data Alignment](http://www.nasm.us/doc/nasmdoc4.html#section-4.11.12)
     * もし第二引数が指定されていなければ、
-    * ALIGNTのデフォルト値は`NOP`、そしてALIGNBのデフォルト値は`RESB 1`
+    * `ALIGN`のデフォルト値は`NOP`、そして`ALIGNB`のデフォルト値は`RESB 1`
+    * `RESB`オペコードを使うと、naskは指定したバイト数だけ`0x00`で埋める
 
 ```
         align   4               ; 4byteまで埋める
