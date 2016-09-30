@@ -17,3 +17,11 @@ XはALIGN疑似命令が参照されるデフォルトのアラインメント�
 ```
 
 * [4.11.12 ALIGN and ALIGNB: Data Alignment](http://www.nasm.us/doc/nasmdoc4.html#section-4.11.12)
+
+```
+        align   4               ; 4byteまで埋める
+        align   16              ; 16byteまで埋める
+        align   8,db 0          ; NOPじゃなくて0x00で埋める 
+        align   4,resb 1        ; BSSの中身を4バイトまで埋める 
+        alignb  4               ; 上の行と同様
+```
