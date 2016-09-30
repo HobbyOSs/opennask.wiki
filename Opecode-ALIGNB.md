@@ -8,12 +8,10 @@ ALIGNB ? は、 ALIGN ?, RESB 1 の省略形
 * [ALIGN](https://stackoverflow.com/questions/11277652/what-is-the-meaning-of-align-an-the-start-of-a-section/11277804#11277804)
 
 ```
-The ALIGN directive is accompanied by a number (X).
-This number (X) must be a power of 2. That is 2, 4, 8, 16, and so on...
-
-The directive allows you to enforce alignment of the instruction or data immediately after the directive, on a memory address that is a multiple of the value X.
-
-The extra space, between the previous instruction/data and the one after the ALIGN directive, is padded with NULL instructions (or equivalent, such as MOV EAX,EAX) in the case of code segments, and NULLs in the case of data segments.
-
-The number X, cannot not be greater than the default alignment of the segment in which the ALIGN directive is referenced. It must be less or equal to the default alignment of the segment. More on this to follow...
+ALIGN疑似命令には数値Xが続く。このXは２の倍数でなければならない。例えば、2,4,8,16など。
+この疑似命令は後に続く命令や即値の並びを強制することができる、そのメモリーアドレスはXの倍数となる。
+前にある命令/データとALIGN疑似命令の間の空間はNULL命令（もしくはそれと互換のものMOV, EAX, EAXなど）で埋められる。
+NULLはデータのアラインメントの区切りの中に入る。
+XはALIGN疑似命令が参照されるデフォルトのアラインメント空間以上には大きくできない。
+それはデフォルトのアラインメント空間以下の大きさでなければならない
 ```
