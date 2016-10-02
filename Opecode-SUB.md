@@ -19,3 +19,24 @@ It's a bit troublesome
 0x2B /r		SUB r32, r/m32		r32からr/m32を引きます
 
 ```
+
+* Nask side strange behavior
+```
+SUB     ECX,512/4       ; IPLの分だけ差し引く
+SUB     ECX,1
+```
+
+means
+
+```
+SUB     ECX,128         ; IPLの分だけ差し引く
+SUB     ECX,1
+```
+
+output
+
+```
+SUB     ECX,128         ; 81 e9 80 00 00 00 00 => SUB r/m32, imm32... r/m32からimm32を引きます
+SUB     ECX,1           ; 83 e9 01             => SUB r/m32, imm8 ... r/m32から符号拡張したimm8を引きます
+```
+
