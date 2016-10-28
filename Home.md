@@ -1,17 +1,6 @@
 Welcome to the opennask wiki!
 
-## アセンブラ
-
-* [Opecode MOV](Opecode-MOV)
-* [Opecode JAE](Opecode-JAE)
-* [Opecode JC](Opecode-JC)
-* [Opecode JE](Opecode-JE)
-* [Opecode JMP](Opecode-JMP)
-* [Opecode JNC](Opecode-JNC)
-* [Opecode HLT](Opecode-HLT)
-* [Opecode INT](Opecode-INT)
-* [Opecode CMP](Opecode-CMP)
-
+# アセンブラ
 ## アセンブラ解析
 
 * [80x86 Opcodes](https://courses.engr.illinois.edu/ece390/resources/opcodes.html)
