@@ -18,6 +18,11 @@ Welcome to the opennask wiki!
 
 # 先人のページ
   * [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
+  * [Project_Rena_( unofficial plan : shoko )]()
+
+##Project_Rena_( unofficial plan : shoko )
+
+* [1.NASK環境からの解脱](http://seesaawiki.jp/w/yamaneko1144/d/1.NASK%b4%c4%b6%ad%a4%ab%a4%e9%a4%ce%b2%f2%c3%a6?wiki_id=43738)
 
 ##Cyber Bird x86　OS自作入門
 
