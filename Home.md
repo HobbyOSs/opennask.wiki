@@ -28,7 +28,7 @@ Welcome to the opennask wiki!
 * [.hrbファイルの構造](hrb)
 
 # 先人のページ
-  * [Cyber Bird x86　OS自作入門](#Cyber Bird x86　OS自作入門)
+  * [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
 
 ##Cyber Bird x86　OS自作入門
 
