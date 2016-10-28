@@ -27,6 +27,8 @@ Welcome to the opennask wiki!
 
 * [.hrbファイルの構造](hrb)
 
+# 先人のページ
+
 ## Cyber Bird x86　OS自作入門
 
 OS自作入門のコードをLinux上で実現している。levelfour氏は、アセンブラにGASを使用している点が私と違うようだ。
