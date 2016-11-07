@@ -9,7 +9,8 @@
 エラーになる。`make.bat`のパス指定がまずい。
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161107205539"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161107/20161107205539.png" alt="20161107205539"></a>
 
-    * `make.bat` 
+  * `make.bat` の修正
+
 ```
 --- a/make.bat
 +++ b/make.bat
