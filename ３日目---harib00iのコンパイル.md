@@ -24,6 +24,23 @@
 * `Makefile` を以下のように置換
 
 ```
-../z_tools/
-../../../tolset/z_tools/
+--- a/Makefile
++++ b/Makefile
+@@ -1,5 +1,5 @@
+-TOOLPATH = ../z_tools/
+-INCPATH  = ../z_tools/haribote/
++TOOLPATH = ../../../tolset/z_tools/
++INCPATH  = ../../../tolset/z_tools/haribote/
+
+ MAKE     = $(TOOLPATH)make.exe -r
+ NASK     = $(TOOLPATH)nask.exe
+@@ -47,7 +47,7 @@ haribote.sys : asmhead.bin bootpack.hrb Makefile
+        copy /B asmhead.bin+bootpack.hrb haribote.sys
+
+ haribote.img : ipl10.bin haribote.sys Makefile
+-       $(EDIMG)   imgin:../z_tools/fdimg0at.tek \
++       $(EDIMG)   imgin:../../../tolset/z_tools/fdimg0at.tek \
+                wbinimg src:ipl10.bin len:512 from:0 to:0 \
+                copy from:haribote.sys to:@: \
+                imgout:haribote.img
 ```
