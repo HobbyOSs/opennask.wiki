@@ -1,6 +1,7 @@
 # 手順
 
 [harib00i.zip](https://trello-attachments.s3.amazonaws.com/5820750c31ee6d42cb756e46/58207577423ecd3f30ebb3fb/5c830d62e08e530fb5e5675d88635e20/harib00i.zip)
+[harib01a](https://trello-attachments.s3.amazonaws.com/5820750c31ee6d42cb756e46/58207577423ecd3f30ebb3fb/fa008b382730e1d4dfb457c028ed8050/harib01a.zip)
 
 * `!cons_nt.bat` をダブルクリック
 
