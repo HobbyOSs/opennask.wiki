@@ -28,11 +28,10 @@ Welcome to the opennask wiki!
 
 たぶんosaskの元ネタじゃないかな、`DJ wrote his own DOS extender called go32` とある。
 
-##Project_Rena_( unofficial plan : shoko )
-
 COFFの仕様など
-
 * [DJGPP COFF Spec](http://www.delorie.com/djgpp/doc/coff/)
+
+##Project_Rena_( unofficial plan : shoko )
 
 GNUツールでのOsaskブートストラップを行っている。たぶん結構経験者。
 
