@@ -20,8 +20,13 @@ Welcome to the opennask wiki!
 * [.hrbファイルの構造](hrb)
 
 # 先人のページ
+  * [delorie software]()
   * [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
   * [Project_Rena_( unofficial plan : shoko )](#project_rena_-unofficial-plan--shoko-)
+
+##delorie software
+
+たぶんosaskの元ネタじゃないかな、`DJ wrote his own DOS extender called go32` とある。
 
 ##Project_Rena_( unofficial plan : shoko )
 
