@@ -28,7 +28,11 @@ _io_hlt:    ; void io_hlt(void);
 
 アセンブラ自体は簡単そうに見えるが、出力する側からすると面倒なことこの上ない。テキストがどのように出力されるか頭出しをすると…
 
-| nask              | 出力されるバイナリ |
-| ----------------- | ---------------- |
-|`[FORMAT "WCOFF"]` |                  |
+<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161120175714"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161120/20161120175714.png" alt="20161120175714"></a>
+
+| nask                  | 出力されるバイナリ   |
+| --------------------- | ------------------ |
+|`[FORMAT "WCOFF"]`     | 画像のNTヘッダの部分 |
+|`[BITS 32]`            | あんまり意味なし     |
+|`[FILE "naskfunc.nas"]`| セクションヘッダ     |
 
