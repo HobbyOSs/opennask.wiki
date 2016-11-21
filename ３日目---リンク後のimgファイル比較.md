@@ -2,6 +2,8 @@
 
 [harib00iの比較](http://mergely.com/R63EmhpK/)
 
+<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202434"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202434.png" alt="20161121202434"></a>
+
 ```
 0000000 eb 4e 90 48 41 52 49 42 4f 54 45 00 02 01 01 00		0000000 eb 4e 90 48 41 52 49 42 4f 54 45 00 02 01 01 00
 0000020 02 e0 00 40 0b f0 09 00 12 00 02 00 00 00 00 00		0000020 02 e0 00 40 0b f0 09 00 12 00 02 00 00 00 00 00
