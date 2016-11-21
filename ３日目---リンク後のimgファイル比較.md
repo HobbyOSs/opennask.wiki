@@ -20,6 +20,7 @@
   * `-t Specifies the number of tracks on the disk. `
   * `-T Specifies the number of total sectors on the disk. Only one of these 2 options may be specified (tracks or total sectors) `
   * `mformat -T 2880 -t 160`
+  * このコマンドを打っても、全セクター数(Large Sector)には値は入らない。「FAT12/16ボリュームで総セクタ数が0x10000未満のとき、このフィールドは無効値(0)でなければならなず、真の値はBPB_TotSec16に設定される。」から。
 
 ```
 全セクター数              : 2880
