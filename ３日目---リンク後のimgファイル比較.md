@@ -49,6 +49,16 @@
 ```
 
 ２箇所目の後半、`0x00002600` バイト以降を見ると明らかに違いがある
+OS自作入門 p.372によれば、どうやらこれは構造体らしい。p.701ページにそれの中身が書いてあるので書き写す。
+
+```
+struct FILEINFO {
+    unsigned char name[8], ext[3], type;
+    char reserve[10];
+    unsigned short time, date, clustno;
+    unsinged int size;
+}
+```
 
 * `haribote.img(正規版)`  
 
