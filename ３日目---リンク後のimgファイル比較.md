@@ -126,6 +126,8 @@ struct FILEINFO {
 
 * `haribote.img(不正規版)`  
     * やっぱり途中で`intel2gas`を通さないとダメみたいです…
+    * [Software optimization resources](http://www.agner.org/optimize/) にある objconvを使ったほうがよさそう
+    * [`gcc` でオブジェクト生成　→ オブジェクトからMASM形式のアセンブラ生成](http://stackoverflow.com/a/20743090/2565527)
 
 ```
 # ここからはasmhead.nasの内容
