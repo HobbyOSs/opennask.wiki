@@ -4,6 +4,7 @@
 
 * 右が正規なosaskツールで出力したバイナリ
 
+* １箇所目
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202434"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202434.png" alt="20161121202434"></a>
 
 ```
@@ -14,3 +15,11 @@
 0000100 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00		0000100 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 0000120 b8 00 00 8e d0 bc 00 7c 8e d8 b8 20 08 8e c0 b5		0000120 b8 00 00 8e d0 bc 00 7c 8e d8 b8 20 08 8e c0 b5
 ```
+
+* ２箇所目
+
+<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202435"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202435.png" alt="20161121202435"></a>
+
+* ３箇所目
+
+<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202436"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202436.png" alt="20161121202436"></a>
