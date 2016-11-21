@@ -9,6 +9,8 @@
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202434"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202434.png" alt="20161121202434"></a>
 
 * `HARIBOTEOS FAT12` の部分が消えてしまっている
+  * コマンドに HARIBOTEOS を指定して解消 
+  * `mformat -f 1440 -l HARIBOTEOS -C -B ${03_day_harib00i_IPLB} -i ${03_day_harib00i_OS}`
 
 ```
 00000020: 400b 0000 0000 29ff ffff ff48 4152 4942  @.....)....HARIB
