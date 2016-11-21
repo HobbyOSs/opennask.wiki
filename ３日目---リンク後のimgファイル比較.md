@@ -4,7 +4,7 @@
 
 ### 右が正規なosaskツールで出力したバイナリ
 
-## １箇所目
+## １箇所目 - [[feature/adjust osask style] Fix binary format as same as osask](https://github.com/Hiroyuki-Nagata/opennask/pull/14) で修正
 
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202434"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202434.png" alt="20161121202434"></a>
 
@@ -36,6 +36,8 @@
 ## ２箇所目
 
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202435"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202435.png" alt="20161121202435"></a>
+
+* `FAT12` の仕様らしい。指し示す場所がずれてる？
 
 ```
 0000760 00 00 00 00 00 00 00 00 00 00 00 00 00 00 55 aa		0000760 00 00 00 00 00 00 00 00 00 00 00 00 00 00 55 aa
