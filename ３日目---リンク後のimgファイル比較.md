@@ -8,9 +8,13 @@
 
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202434"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202434.png" alt="20161121202434"></a>
 
-* `HARIBOTEOS FAT12` の部分が消えてしまっている
-  * コマンドに HARIBOTEOS を指定して解消 
-  * `mformat -f 1440 -l HARIBOTEOS -C -B ${03_day_harib00i_IPLB} -i ${03_day_harib00i_OS}`
+[３日目のアセンブラをダンプ（前編）- harib00a](https://github.com/Hiroyuki-Nagata/opennask/wiki/%EF%BC%93%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97%EF%BC%88%E5%89%8D%E7%B7%A8%EF%BC%89#harib00a) に詳細を書きました。
+
+* ボリューム ラベル `HARIBOTEOS` の部分
+  * `mformat -l HARIBOTEOS`
+
+* ボリューム シリアル番号 `0xffffffff` の部分
+  * `mformat -N 0xffffffff`
 
 ```
 00000020: 400b 0000 0000 29ff ffff ff48 4152 4942  @.....)....HARIB
