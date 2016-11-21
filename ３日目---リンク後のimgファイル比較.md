@@ -1,10 +1,8 @@
 * リンク後のファイル内容比較
 
-[harib00iの比較](http://mergely.com/R63EmhpK/)
-
 ### 右が正規なosaskツールで出力したバイナリ
 
-## １箇所目
+## １箇所目 [diff](http://mergely.com/R63EmhpK/)
 [[feature/adjust osask style] Fix binary format as same as osask](https://github.com/Hiroyuki-Nagata/opennask/pull/14) で修正
 
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202434"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202434.png" alt="20161121202434"></a>
