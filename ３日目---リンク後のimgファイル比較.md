@@ -124,6 +124,7 @@ struct FILEINFO {
 ```
 
 * `haribote.img(不正規版)`  
+    * やっぱり途中で`intel2gas`を通さないとダメみたいです…
 
 ```
 # ここからはasmhead.nasの内容
