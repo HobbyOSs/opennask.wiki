@@ -15,6 +15,17 @@
 00000030: 4f54 454f 5320 4641 5431 3220 2020 0000  OTEOS FAT12   ..
 ```
 
+要はこのへん
+
+```
+        DD      2880            ; 400b0000
+        DB      0,0,0x29        ; 000029
+        DD      0xffffffff      ; ffffffff
+        DB      "HARIBOTEOS "   ; 48415249424f54454f5320
+        DB      "FAT12   "      ; 4641543132202020
+        RESB    18              ; 000000000000000000000000000000000000
+```
+
 * ２箇所目
 
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202435"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202435.png" alt="20161121202435"></a>
