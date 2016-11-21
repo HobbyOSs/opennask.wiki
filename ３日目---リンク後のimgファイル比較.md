@@ -36,7 +36,7 @@
 
 ## ２箇所目 リンカが付加するファイル名の違い
 
-* [diff](http://mergely.com/A41tvCXh/)
+* [対象のdiff](http://mergely.com/A41tvCXh/)
 
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202435"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202435.png" alt="20161121202435"></a>
 
@@ -65,6 +65,8 @@ struct FILEINFO {
 ```
 
 ![NASK環境からの解脱 - より](https://cloud.githubusercontent.com/assets/1238507/19854819/6a7e9162-9fb4-11e6-9796-1d4b485a7253.jpg)
+
+`0x2600` 以降は結合したファイルの名前とかが入ってそうだ。正確な仕様は未調査。
 
 * `haribote.img(正規版)`  
 
