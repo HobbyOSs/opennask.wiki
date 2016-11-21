@@ -72,6 +72,7 @@ struct FILEINFO {
 ```
 
 * `haribote.img(不正規版)`  
+  * ここも、`mformat -l HARIBOTESYS` で指定すれば修正できるが、修正しなくても問題ないように見える
 
 ```
 00002600: 4841 5249 424f 5445 4f53 2008 0000 f1ba  HARIBOTEOS .....
