@@ -32,7 +32,7 @@
 00000030: 4f54 454f 5320 4641 5431 3220 2020 0000  OTEOS FAT12   ..
 ```
 
-## ２箇所目
+## ２箇所目 [diff](http://mergely.com/A41tvCXh/)
 
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202435"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202435.png" alt="20161121202435"></a>
 
