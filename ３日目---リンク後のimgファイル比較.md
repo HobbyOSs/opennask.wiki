@@ -93,6 +93,7 @@ struct FILEINFO {
 
 * `haribote.img(正規版)`  
     * さっきのメモリマップの通り、`0x4200`からきれいにバイナリが入っている
+![NASK環境からの解脱 - より](https://cloud.githubusercontent.com/assets/1238507/19854819/6a7e9162-9fb4-11e6-9796-1d4b485a7253.jpg)
 
 ```
 # ここからはasmhead.nasの内容
