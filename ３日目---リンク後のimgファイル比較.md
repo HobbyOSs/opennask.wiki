@@ -19,7 +19,13 @@
 * 全セクター数(Large Sector) `0x400b0000` の部分
   * `-t Specifies the number of tracks on the disk. `
   * `-T Specifies the number of total sectors on the disk. Only one of these 2 options may be specified (tracks or total sectors) `
-  * `mformat -T -t`
+  * `mformat -T 2880 -t 160`
+
+```
+全セクター数              : 2880
+トラックあたりのセクター数  : 18
+トラック数                : 2880/18 = 160
+```
 
 ```
 00000020: 400b 0000 0000 29ff ffff ff48 4152 4942  @.....)....HARIB
