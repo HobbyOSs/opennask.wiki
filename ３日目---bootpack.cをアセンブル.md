@@ -53,6 +53,7 @@ _HariMain:              ;
 	MOV	EBP,ESP         ; 89e5
 L2:                     ; 
 	JMP	L2              ; ebfe
+                        ; 残り 55 89e5 5de9 f2ff は？
 ```
 
 ### bootpack.bim
