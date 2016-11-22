@@ -47,12 +47,12 @@ L2:
 [BITS 32]
 [FILE "bootpack.c"]
 [SECTION .text]
-	GLOBAL	_HariMain
-_HariMain:
-	PUSH	EBP
-	MOV	EBP,ESP
-L2:
-	JMP	L2
+	GLOBAL	_HariMain ; 
+_HariMain:                ; 
+	PUSH	EBP       ; 
+	MOV	EBP,ESP   ; 89e5
+L2:                       ; 
+	JMP	L2        ; ebfe
 ```
 
 ### bootpack.bim
