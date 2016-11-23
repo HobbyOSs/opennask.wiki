@@ -1,4 +1,4 @@
-* ここでは既存のリンクについての現状を図示する、解決策は次項で
+* ここでは既存のリンクについての現状を図示する、解決策は[３日目 .hrb形式をfdに書き込む](https://github.com/Hiroyuki-Nagata/opennask/wiki/%EF%BC%93%E6%97%A5%E7%9B%AE---.hrb%E5%BD%A2%E5%BC%8F%E3%82%92fd%E3%81%AB%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%82%80)で
 
 ## 概要
 
