@@ -21,7 +21,7 @@ Welcome to the opennask wiki!
 ## Osask独自仕様関連
 
 * [.hrbファイルの構造](hrb)
-* [メモリマップ]()
+* [Osaskのメモリマップ]()
 
 # 先人のページ
   * [delorie software](#delorie-software)
