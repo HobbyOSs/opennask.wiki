@@ -5,7 +5,7 @@
 
 * `osask`は既存のリンカ(ld)を使わず、独自ツールで独自フォーマットの`.bim`, `.hrb`を作成する
 * 先人は、それに対抗するため(?)、`ld`のリンカスクリプトを用いてオブジェクトからそれぞれの形式に変換する道筋を提示している
-    * `obj` to `bim`
+    * `obj` to `bim` については [bootpack.ld](https://gist.githubusercontent.com/Hiroyuki-Nagata/1441284f27c7f9f49faea287e731fbfd/raw/2cc5f4ad94a4b47414b838b0e57dcb21b90948df/bootpack.ld)
     * `obj` to `hrb` については [bootpack.ld](https://gist.githubusercontent.com/Hiroyuki-Nagata/0bef0934ada0af314529dc7601eca241/raw/1d32099b8792b81ff921c19675f8ca00f9ada889/bootpack.ld)
 
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161123124357"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161123/20161123124357.png" alt="20161123124357"></a>
