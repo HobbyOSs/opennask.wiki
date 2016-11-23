@@ -3,6 +3,9 @@
 
 ## 概要
 
+* `osask`は既存のリンカ(ld)を使わず、独自ツールで独自フォーマットの`.bim`, `.hrb`を作成する
+* 先人は、それに対抗するため(?)、`ld`のリンカスクリプトを用いてオブジェクトからそれぞれの形式に変換する道筋を提示している
+
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161123124357"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161123/20161123124357.png" alt="20161123124357"></a>
 
 ### 右が正規なosaskツールで出力したバイナリ
