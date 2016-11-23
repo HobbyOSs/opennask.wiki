@@ -27,7 +27,7 @@ Welcome to the opennask wiki!
   * [delorie software](#delorie-software)
   * 2006年11月 [Project_Rena_( unofficial plan : shoko )](#project_rena_-unofficial-plan--shoko-)
   * 2011年10月 [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
-  * 2013年 1月 [『30日でできる！OS自作入門』のメモ](http://vanya.jp.net/os/haribote.html)
+  * 2013年 1月 [『30日でできる！OS自作入門』のメモ](#30%E6%97%A5%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8Bos%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80%E3%81%AE%E3%83%A1%E3%83%A2)
 
 ##delorie software
 
@@ -77,7 +77,8 @@ OS自作入門のコードをLinux上で実現している。levelfour氏は、�
 
 ##『30日でできる！OS自作入門』のメモ
 
-
+もっと早く見つけたかった…
+* 同じく、OS自作入門のコードをLinux上で実現している。ivan111氏はWEB上にいろいろ私が欲しかった情報を書いてある
 
 
 
