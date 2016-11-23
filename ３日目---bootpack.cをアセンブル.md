@@ -1,6 +1,10 @@
 * `bootpack.c`をコンパイルしてオブジェクトファイルへ、そこから`objconv`でアセンブラ化
 * アセンブラをもう一度`opennask`でオブジェクトファイルへ…
 
+## 概要
+
+<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161123124357"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161123/20161123124357.png" alt="20161123124357"></a>
+
 ### 右が正規なosaskツールで出力したバイナリ
 
 ## 差異のある箇所
