@@ -25,8 +25,9 @@ Welcome to the opennask wiki!
 
 # 先人のページ
   * [delorie software](#delorie-software)
-  * [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
   * [Project_Rena_( unofficial plan : shoko )](#project_rena_-unofficial-plan--shoko-)
+  * [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
+  * [『30日でできる！OS自作入門』のメモ](http://vanya.jp.net/os/haribote.html)
 
 ##delorie software
 
