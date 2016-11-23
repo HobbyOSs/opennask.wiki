@@ -14,6 +14,7 @@ Welcome to the opennask wiki!
 * [３日目 - リンク後のimgファイル比較](%EF%BC%93%E6%97%A5%E7%9B%AE---%E3%83%AA%E3%83%B3%E3%82%AF%E5%BE%8C%E3%81%AEimg%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E6%AF%94%E8%BC%83)
 * [３日目 - bootpack.cをアセンブル](%EF%BC%93%E6%97%A5%E7%9B%AE---bootpack.c%E3%82%92%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB)
 * [３日目 - .hrb形式をfdに書き込む](%EF%BC%93%E6%97%A5%E7%9B%AE---.hrb%E5%BD%A2%E5%BC%8F%E3%82%92fd%E3%81%AB%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%82%80)
+* [４日目のアセンブラをダンプ（前編）]()
 
 ## FAT12
 
