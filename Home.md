@@ -23,11 +23,11 @@ Welcome to the opennask wiki!
 * [.hrbファイルの構造](hrb)
 * [Osaskのメモリマップ]()
 
-# 先人のページ
+# 先人のページ (…これに並びたいものだ）
   * [delorie software](#delorie-software)
-  * [Project_Rena_( unofficial plan : shoko )](#project_rena_-unofficial-plan--shoko-)
-  * [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
-  * [『30日でできる！OS自作入門』のメモ](http://vanya.jp.net/os/haribote.html)
+  * 2006年11月 [Project_Rena_( unofficial plan : shoko )](#project_rena_-unofficial-plan--shoko-)
+  * 2011年10月 [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
+  * 2013年 1月 [『30日でできる！OS自作入門』のメモ](http://vanya.jp.net/os/haribote.html)
 
 ##delorie software
 
