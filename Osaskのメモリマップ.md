@@ -3,6 +3,8 @@
 
 さて、ここで情報が必要な理由はosaskのブートシーケンスをわかりやすく図示するためだ。やっていることは [NASK環境からの解脱](http://seesaawiki.jp/w/yamaneko1144/d/1.NASK%b4%c4%b6%ad%a4%ab%a4%e9%a4%ce%b2%f2%c3%a6?wiki_id=43738) でやられていたことの延長に過ぎない。まあ他の人が同じことを気にしているかもしれないので。
 
+# メモリマップ情報
+
 * 参考とした情報
     * [NASK環境からの解脱 - 1.1 ブートシーケンス](http://seesaawiki.jp/w/yamaneko1144/d/1.NASK%b4%c4%b6%ad%a4%ab%a4%e9%a4%ce%b2%f2%c3%a6?wiki_id=43738)
     * [AT互換機でのメモリマップ](https://web.archive.org/web/20150318004457/http://community.osdev.info/index.php?%28AT%29memorymap)
