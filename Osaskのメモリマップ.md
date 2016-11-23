@@ -9,6 +9,10 @@
     * [NASK環境からの解脱 - 1.1 ブートシーケンス](http://seesaawiki.jp/w/yamaneko1144/d/1.NASK%b4%c4%b6%ad%a4%ab%a4%e9%a4%ce%b2%f2%c3%a6?wiki_id=43738)
     * [AT互換機でのメモリマップ](https://web.archive.org/web/20150318004457/http://community.osdev.info/index.php?%28AT%29memorymap)
 
+* osask上で使われているメモリマップ情報(NASK環境からの解脱より)
+
+<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20060923214028"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20060923/20060923214028.jpg" alt="20060923214028"></a>
+
 * AT互換機でのメモリマップ
 
 | メモリ空間                       | コメント                                                    |  
@@ -33,7 +37,3 @@
 | 0x00000400 - 0x000004ff  | BIOS用ワークエリア？						|  
 | 0x00007c00 - 0x00007dff  | ブートセクタが読み込まれるアドレス					|  
 | 0x0009fc00 - 0x0009ffff  | ACPI用ワークエリア（の場合がある）					| 
-
-* osask上で使われているメモリマップ情報(NASK環境からの解脱より)
-
-<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20060923214028"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20060923/20060923214028.jpg" alt="20060923214028"></a>
