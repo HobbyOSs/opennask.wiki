@@ -5,6 +5,7 @@ OS自作をする際には、フロッピーディスクに情報を書き込む
 
 [FATファイル・システム仕様書 by Microsoft (FATの理解・実装に必要な唯一のリファレンス)](http://www.microsoft.com/whdc/system/platform/firmware/fatgen.mspx)  
 [FATファイル・システム概要 (↑を読むためのガイド)](http://elm-chan.org/docs/fat.html)  
+[FATファイル システムのしくみと操作法](http://elm-chan.org/docs/fat.html)
 
 **FAT12のファイル構造を作成できるライブラリ**
 
