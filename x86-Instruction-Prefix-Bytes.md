@@ -15,9 +15,18 @@
 16bitレジスタを選択するために**Register-size prefix**が現れる。
 
 # 0x66
+
+* Operand override, 66h. Changes size of data expected by default mode of the instruction e.g. 16-bit to 32-bit and vice versa.
+
 ```
-Operand override, 66h. Changes size of data expected by default mode of the instruction
-e.g. 16-bit to 32-bit and vice versa.
+(a) 16-bit instruction mode
+ _________  ___________  ____________  _________
+| Opcode  ||MOD-REG-R/M||Displacement||Immediate|
+|         ||           ||            ||0-4 bytes|
+|1-2 bytes|| 0-1 bytes ||            ||         |
+|         ||           ||            ||         |
+|         ||           ||            ||         |
+ ---------  -----------  ------------  ---------
 ```
 
 # 0x67
