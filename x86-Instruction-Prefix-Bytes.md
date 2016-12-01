@@ -30,7 +30,16 @@
 ```
 
 # 0x67
+
+* Address override, 67h. Changes size of address expected by the instruction. 32-bit address could switch to 16-bit and vice versa.
+
 ```
-Address override, 67h. Changes size of address expected by the instruction.
-32-bit address could switch to 16-bit and vice versa.
+(b) 32-bit instruction mode (80386 through Pentium 4 only)
+ ........  ........  _________  ___________  .........  __________________
+:Address ::Operand :| Opcode  ||MOD-REG-R/M|:Scaled   :|Displace-||Immediate|
+:size    ::size    :|         ||           |:Index    :|ment     ||0-4bytes |
+:0-1bytes::0-1bytes:|1-2 bytes|| 0-1 bytes |:0-1 bytes:|         ||         |
+:Prefix  ::        :|         ||           |:         :|         ||         |
+:67H     ::66H     :|         ||           |:         :|         ||         |
+ ''''''''  ''''''''  ---------  -----------  '''''''''  ------------------
 ```
