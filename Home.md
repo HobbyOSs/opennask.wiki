@@ -32,6 +32,8 @@ Welcome to the opennask wiki!
 
 # 先人のページ (…これに並びたいものだ）
   * [delorie software](#delorie-software)
+  * 2002年 4月 [LMKOS](lmkos)
+  * 2004年 x月 [CORON](CORON)
   * 2006年11月 [Project_Rena_( unofficial plan : shoko )](#project_rena_-unofficial-plan--shoko-)
   * 2011年10月 [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
   * 2012年 9月 [OSみたいなHello World(自作OS)](#os%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AAhello-world%E8%87%AA%E4%BD%9Cos)
