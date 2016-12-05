@@ -34,7 +34,7 @@ Welcome to the opennask wiki!
   * [delorie software](#delorie-software)
   * 2006年11月 [Project_Rena_( unofficial plan : shoko )](#project_rena_-unofficial-plan--shoko-)
   * 2011年10月 [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
-  * 2012年 9月 [OSみたいなHello World(自作OS)](#)
+  * 2012年 9月 [OSみたいなHello World(自作OS)](#os%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AAhello-world%E8%87%AA%E4%BD%9Cos)
   * 2013年 1月 [『30日でできる！OS自作入門』のメモ](#30%E6%97%A5%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8Bos%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80%E3%81%AE%E3%83%A1%E3%83%A2)
 
 ##delorie software
