@@ -17,6 +17,10 @@ Welcome to the opennask wiki!
 * [４日目のアセンブラをダンプ（前編）](%EF%BC%94%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97%EF%BC%88%E5%89%8D%E7%B7%A8%EF%BC%89)
 * [x86 Instruction Prefix Bytes](x86-Instruction-Prefix-Bytes)
 
+## GUI
+
+* [Microwindowsの実装と評価](http://www.embedded.jp/article/microwindows-2.html)
+
 ## FAT12
 
 * [ディスクイメージファイルの作成について FAT12](%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6---FAT12)
