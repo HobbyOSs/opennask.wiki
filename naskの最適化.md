@@ -14,4 +14,12 @@ PUSH EAX
 0x50+rd
 ```
 
-[how does push and pop work in assembly](http://stackoverflow.com/a/26026415/2565527)
+なのだが、実際出てくるバイナリは
+
+```
+0x66 0x89 0x44 0x24 0x06
+```
+
+どうも、最適化のために`PUSH`を`MOV`に変換しているくさい
+
+## [how does push and pop work in assembly](http://stackoverflow.com/a/26026415/2565527)
