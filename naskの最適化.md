@@ -5,6 +5,7 @@
 naskの処理をよくよくみていると、通常でも `POP` や `PUSH` が `MOV`で代用されている。
 
 ```
+MOV  EAX,[ESP+4]
 PUSH EAX
 ```
 
