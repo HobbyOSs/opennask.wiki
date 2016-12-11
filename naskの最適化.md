@@ -23,3 +23,15 @@ PUSH EAX
 どうも、最適化のために`PUSH`を`MOV`に変換しているくさい
 
 ## [how does push and pop work in assembly](http://stackoverflow.com/a/26026415/2565527)
+
+PUSH:
+```
+ ESP := ESP-4  ; for x86; -8 for x64
+ MEMORY[ESP]:=<operandvalue>
+```
+
+POP:
+```
+ <operandtarget>:=MEMORY[ESP];
+ ESP:=ESP+4    ; for x86; +8 for x64
+```
