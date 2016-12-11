@@ -30,7 +30,7 @@ Welcome to the opennask wiki!
 ## Osask独自仕様関連
 
 * [.hrbファイルの構造](hrb)
-* [Osaskのメモリマップ]()
+* [naskの最適化](#)
 
 # 先人のページ (…これに並びたいものだ）
   * [delorie software](#delorie-software)
