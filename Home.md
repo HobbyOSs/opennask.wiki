@@ -27,7 +27,7 @@ Welcome to the opennask wiki!
 
 ## COFF
 
-* [COFF形式ファイルのいろいろ](#)
+* [COFF形式ファイルのいろいろ](COFF%E5%BD%A2%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%81%84%E3%82%8D%E3%81%84%E3%82%8D)
 
 ## FAT12
 
