@@ -25,6 +25,10 @@ Welcome to the opennask wiki!
 
 * [Microwindowsの実装と評価](http://www.embedded.jp/article/microwindows-2.html)
 
+## COFF
+
+* [COFF形式ファイルのいろいろ](#)
+
 ## FAT12
 
 * [ディスクイメージファイルの作成について FAT12](%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6---FAT12)
