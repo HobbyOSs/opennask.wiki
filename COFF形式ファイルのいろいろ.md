@@ -14,6 +14,8 @@ Locreate：再配置のアナグラム
 
 <a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161215022206"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161215/20161215022206.png" alt="20161215022206"></a>
 
+* [Introduction to PE/COFF](http://www.snippynotes.com/note/5)
+
 # 考察
 
 上の図で言うところの `_printf` というシンボルと同様の再配置情報を計算したい
