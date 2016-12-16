@@ -20,6 +20,7 @@ Welcome to the opennask wiki!
 * [５日目の解析](%EF%BC%95%E6%97%A5%E7%9B%AE%E3%81%AE%E8%A7%A3%E6%9E%90)
 * [５日目の処理](%EF%BC%95%E6%97%A5%E7%9B%AE%E3%81%AE%E5%87%A6%E7%90%86)
 * [６日目の解析](%EF%BC%96%E6%97%A5%E7%9B%AE%E3%81%AE%E8%A7%A3%E6%9E%90)
+* [９日目の解析](%EF%BC%99%E6%97%A5%E7%9B%AE%E3%81%AE%E8%A7%A3%E6%9E%90)
 
 ## GUI
 
