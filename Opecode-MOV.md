@@ -81,15 +81,13 @@ BL = 3	BX = 3	EBX = 3
         MOV     EDI,BOTPAK      ; 66bf00002800
 ```
 
-* offsetのMOV
+* labelを即値とするMOV
 
-これだけかなり特殊
-[FASM vc MASM trasnlation problem in mov si, offset msg](http://stackoverflow.com/questions/2978998/fasm-vc-masm-trasnlation-problem-in-mov-si-offset-msg)
+特殊に見えるが`0xB8+rw | MOV r16, imm16` の機械語にあたる
 
 ```
-; be: SIに対してMOVするニーモニック
-; 74: このMOV命令からラベルまでの距離
-; 7c: 一番上で定めたこのプログラムのロードポイント
+; 0xbe     : 0xB8+r, SIは+6(110)なので0xB8+6=0xBE
+; 0x74,0x7c: このMOV命令からラベルまでの距離をWORD単位で格納(リトルエンディアン)
 MOV		SI,msg    ; be747c
 ```
 
