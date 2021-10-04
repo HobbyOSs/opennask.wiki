@@ -96,10 +96,10 @@ OS自作入門のコードをLinux上で実現している。levelfour氏は、�
 
 ## OSみたいなHello World(自作OS)
 
-[OSみたいなHello World(自作OS)](http://koujinogaku.web.fc2.com/helloworld/)
+[OSみたいなHello World(自作OS)](https://web.archive.org/web/20130114044059/http://koujinogaku.web.fc2.com/helloworld/)
 
-やろうとしてたことがもうやられている…くそー
-microwindowsという組み込み向けGUIのライブラリ（X11やWin32より下のレイヤ）でGUIを構築してらっしゃる。
+- やろうとしてたことがもうやられている…くそー
+- microwindowsという組み込み向けGUIのライブラリ（X11やWin32より下のレイヤ）でGUIを構築してらっしゃる。
 
 ##『30日でできる！OS自作入門』のメモ
 
