@@ -1,4 +1,5 @@
 * [ADD命令（Add）](https://web.archive.org/web/20200224025731/https://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/ADD.html)
+* よく見ると上記の表は間違えていた。[デベロッパーズ・マニュアル、中巻 A: 命令セット・リファレンス A-M](http://www.intel.co.jp/content/dam/www/public/ijkk/jp/ja/documents/developer/IA32_Arh_Dev_Man_Vol2A_i.pdf)を見よう。
 
 結構複雑
 
