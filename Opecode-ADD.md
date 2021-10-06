@@ -10,17 +10,15 @@
 隙間を適切に埋めることによって数値としての同一性を維持する手法である。
 ```
 
-* [80x86 Opcodes](https://courses.engr.illinois.edu/ece390/resources/opcodes.html)
-上の表のほうが若干簡単かもしれない
-
 ```
 0x04 ib		ADD AL, imm8		imm8をALに加算する
 0x05 iw		ADD AX, imm16		imm16をAXに加算する
 0x05 id		ADD EAX, imm32		imm32をEAXに加算する
+
 0x80 /0 ib	ADD r/m8, imm8		imm8をr/m8に加算する
 0x81 /0 iw	ADD r/m16, imm16	imm16をr/m16に加算する
 0x81 /0 id	ADD r/m32, imm32	imm32をr/m32に加算する
-0x81 /0 ib	ADD r/m8, imm8		imm8をr/m8に加算する
+
 0x83 /0 ib	ADD r/m16, imm8		符号拡張imm8をr/m16に加算する
 0x83 /0 ib	ADD r/m32, imm8		符号拡張imm8をr/m32に加算する
 0x00 /r		ADD r/m8, r8		r8をr/m8に加算する
