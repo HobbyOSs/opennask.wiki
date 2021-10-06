@@ -1,4 +1,4 @@
-* [ADD命令（Add）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/ADD.html)
+* [ADD命令（Add）](https://web.archive.org/web/20200224025731/https://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/ADD.html)
 
 結構複雑
 
