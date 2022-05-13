@@ -39,7 +39,7 @@ Welcome to the opennask wiki!
 
 * [.hrbファイルの構造](hrb)
 
-# 先人のページ (…これに並びたいものだ）
+### 先人のページ
   * [delorie software](#delorie-software)
   * 2002年 4月 [LMKOS](lmkos)
   * 2004年 x月 [CORON](CORON)
