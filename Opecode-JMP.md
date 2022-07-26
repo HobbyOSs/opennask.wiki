@@ -29,7 +29,7 @@
 | 0x50          | b8            |
 
 
-* [JMP命令（Jump）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/JMP.html)
+* [JMP命令（Jump）](https://web.archive.org/web/20150104162844/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/JMP.html)
 ```
 0xEB cb	JMP rel8	次の命令との相対オフセットだけ相対ショートジャンプする
 0xE9 cw	JMP rel16	次の命令との相対オフセットだけ相対ニアジャンプする
