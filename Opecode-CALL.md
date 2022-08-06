@@ -1,5 +1,5 @@
 * [CALL命令（Call Procedure）](https://web.archive.org/web/20180123224723/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/CALL.html)
-** より詳しいマニュアル https://www.felixcloutier.com/x86/call
+    * より詳しいマニュアル https://www.felixcloutier.com/x86/call
 
 ```
 0xE8 cw | CALL rel16
