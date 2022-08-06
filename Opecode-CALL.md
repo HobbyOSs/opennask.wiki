@@ -19,3 +19,5 @@
 - `66 E8 cd` = `CALL rel32`
 
 #### 32 bitモードのとき
+- `E8 cd` = `CALL rel32`
+- `66 E8 cw` = `CALL rel16`
