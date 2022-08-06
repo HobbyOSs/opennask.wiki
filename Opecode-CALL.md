@@ -7,4 +7,8 @@
 
 ジャンプ先の表現が`cw`と`cd`なので、WORD/DWORDサイズで格納しないといけない。これがたぶんJMPと違う。
 
-[[How does the CPU distinguish 'CALL rel16' (E8 cw) and 'CALL rel32' (E8 cd)?](https://stackoverflow.com/questions/44882315/how-does-the-cpu-distinguish-call-rel16-e8-cw-and-call-rel32-e8-cd)](https://stackoverflow.com/a/44882433/2565527)
+### メモ
+
+- [How does the CPU distinguish 'CALL rel16' (E8 cw) and 'CALL rel32' (E8 cd)?](https://stackoverflow.com/questions/44882315/how-does-the-cpu-distinguish-call-rel16-e8-cw-and-call-rel32-e8-cd)
+
+生成される機械語が`cw`と`cd`の違いしかなく、オペコードが0xE8で同一であるが、CPUはどうやって２つを区別しているのか？という話で、結論から書くと0x66の付与で変わる。
