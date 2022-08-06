@@ -1,4 +1,4 @@
-* [OUT命令（Output to Port）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/OUT.html)
+* [OUT命令（Output to Port）](https://web.archive.org/web/20200129075932/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/OUT.html)
 
 まだ簡単なほう
 
