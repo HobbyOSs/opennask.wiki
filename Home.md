@@ -21,6 +21,9 @@ Welcome to the opennask wiki!
 * [９日目の解析](%EF%BC%99%E6%97%A5%E7%9B%AE%E3%81%AE%E8%A7%A3%E6%9E%90)
 * [２０日目の解析]()
 
+### x86の仕様
+* [x86 Instruction Prefix Bytes](https://github.com/HobbyOSs/opennask/wiki/x86-Instruction-Prefix-Bytes)
+
 ### nasm
 
 * [ラベルの判定など](https://github.com/HobbyOSs/opennask/wiki/%E3%83%A9%E3%83%99%E3%83%AB%E3%81%AE%E5%88%A4%E5%AE%9A%E3%81%AA%E3%81%A9)
