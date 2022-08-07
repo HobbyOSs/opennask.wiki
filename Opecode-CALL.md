@@ -8,7 +8,7 @@
 
 ジャンプ先の表現が`cw`と`cd`なので、WORD/DWORDサイズで格納しないといけない。これがたぶんJMPと違う。
 
-### rel16とrel32のサイズを以下に判定するか
+### rel16とrel32のサイズをいかに判定するか
 
 nasmでは以下のようにある
 - [outobj.c: Fix for RIP relative addressing relocation. ](https://github.com/netwide-assembler/nasm/commit/8e6feefb3bd67142777dff1e46255bd7547dc2f6)
