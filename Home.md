@@ -13,7 +13,6 @@ Welcome to the opennask wiki!
 * [３日目 - bootpack.cをアセンブル](%EF%BC%93%E6%97%A5%E7%9B%AE---bootpack.c%E3%82%92%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%AB)
 * [３日目 - .hrb形式をfdに書き込む](%EF%BC%93%E6%97%A5%E7%9B%AE---.hrb%E5%BD%A2%E5%BC%8F%E3%82%92fd%E3%81%AB%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%82%80)
 * [４日目のアセンブラをダンプ（前編）](%EF%BC%94%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97%EF%BC%88%E5%89%8D%E7%B7%A8%EF%BC%89)
-* [x86 Instruction Prefix Bytes](x86-Instruction-Prefix-Bytes)
 * [４日目のアセンブラをダンプ（後編）](%EF%BC%94%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97%EF%BC%88%E5%BE%8C%E7%B7%A8%EF%BC%89)
 * [５日目の解析](%EF%BC%95%E6%97%A5%E7%9B%AE%E3%81%AE%E8%A7%A3%E6%9E%90)
 * [５日目の処理](%EF%BC%95%E6%97%A5%E7%9B%AE%E3%81%AE%E5%87%A6%E7%90%86)
