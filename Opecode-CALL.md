@@ -12,6 +12,11 @@
 
 nasmでは以下のようにある
 - [outobj.c: Fix for RIP relative addressing relocation. ](https://github.com/netwide-assembler/nasm/commit/8e6feefb3bd67142777dff1e46255bd7547dc2f6)
+    - 上は64bitの際の話
+
+
+- 下のように、相対アドレスを`data->size` から取り出している
+https://github.com/netwide-assembler/nasm/blob/5368e4579403daaf6c12165eb857893f8acfc7f8/output/legacy.c#L58-L84
 
 ### 機械語生成したあとCPUはどのように処理されるか
 
