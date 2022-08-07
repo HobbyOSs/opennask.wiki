@@ -21,6 +21,10 @@ Welcome to the opennask wiki!
 * [９日目の解析](%EF%BC%99%E6%97%A5%E7%9B%AE%E3%81%AE%E8%A7%A3%E6%9E%90)
 * [２０日目の解析]()
 
+### nasm
+
+* [ラベルの判定など](https://github.com/HobbyOSs/opennask/wiki/%E3%83%A9%E3%83%99%E3%83%AB%E3%81%AE%E5%88%A4%E5%AE%9A%E3%81%AA%E3%81%A9)
+
 ## COFF
 
 * [COFF形式ファイルのいろいろ](COFF%E5%BD%A2%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%81%84%E3%82%8D%E3%81%84%E3%82%8D)
