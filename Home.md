@@ -36,7 +36,7 @@ Welcome to the opennask wiki!
 
 ## Osask独自仕様関連
 
-* [.hrbファイルの構造](hrb)
+* [.hrbファイルの構造](https://github.com/HobbyOSs/opennask/wiki/hrb#hrb%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E6%A7%8B%E9%80%A0)
 
 
 ### 先人のページ
