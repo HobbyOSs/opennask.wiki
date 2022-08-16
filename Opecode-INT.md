@@ -1,4 +1,4 @@
-* [INT命令（Call to Interrupt Procedure）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/INT.html)
+* [INT命令（Call to Interrupt Procedure）](https://web.archive.org/web/20201011135454/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/INT.html)
 
 簡単そうな命令だ
 
