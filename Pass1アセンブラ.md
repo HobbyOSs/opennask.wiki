@@ -18,8 +18,8 @@
 これらの用語の意味は、特定のアセンブラにおいての文脈に応じて決定されるため、具体的な解釈については使用されているアセンブラのドキュメンテーションを参照することが望ましい。
 
 ### フローチャート
-http://bcaq.blogspot.com/2013/02/draw-flowchart-for-pass-1-assembler-and.html
-https://prac-code.blogspot.com/2014/04/assembler-pass-1.html
+* http://bcaq.blogspot.com/2013/02/draw-flowchart-for-pass-1-assembler-and.html
+* https://prac-code.blogspot.com/2014/04/assembler-pass-1.html
 
 ### パス1アセンブラの解説
 - [PASS-1 Of 2-PASS Assembler Explained with Solved Example in Hindi ll Part-1 ll SPOS](https://www.youtube.com/watch?v=dMCuHpxMV8U)
