@@ -23,8 +23,9 @@ Welcome to the opennask wiki!
 ### x86の仕様
 * [x86 Instruction Prefix Bytes](https://github.com/HobbyOSs/opennask/wiki/x86-Instruction-Prefix-Bytes)
 
-### nasm
+### アセンブラ仕様
 
+* [Pass1アセンブラ](https://github.com/HobbyOSs/opennask/wiki/Pass1%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9)
 * [ラベルの判定など](https://github.com/HobbyOSs/opennask/wiki/%E3%83%A9%E3%83%99%E3%83%AB%E3%81%AE%E5%88%A4%E5%AE%9A%E3%81%AA%E3%81%A9)
 
 ## COFF
