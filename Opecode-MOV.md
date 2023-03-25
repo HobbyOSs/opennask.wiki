@@ -1,4 +1,6 @@
-* バイナリをダンプして腑分けしてみる
+* [MOV命令（Move/Move to/from Segment Register） ](https://web.archive.org/web/20200102050043/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/MOV.html)
+
+* 網羅的な表
 [X86 Opcode and Instruction Reference Home](http://ref.x86asm.net/coder32.html)
 
 * ModR/Mバイトの解釈
