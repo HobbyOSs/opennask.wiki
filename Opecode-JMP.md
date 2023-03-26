@@ -37,16 +37,8 @@
 ```
 
 * 実装メモ
-
-```
-     // label: (label_dstと呼ぶ)
-     // 1) label_dstの位置を記録する → label_dst_stack
-     // 2) 同名のlabel_srcが保存されていれば、オフセット値を計算して終了
-
-     // OPECODE label (label_srcと呼ぶ)
-     // 1) 同名のlabel_dstが保存されていれば、オフセット値を計算して終了
-     // 2) 同名のlabel_dstが保存されていなければ、label_srcの位置を保存する → label_src_stack
-```
+    * JMPに限らずアセンブラのラベルジャンプの処理を作成するには、その絶対アドレスの計算の前にすべての命令を構文解析しないといけない
+    * この問題は"forward reference"として知られ、一般的には[「Pass1アセンブラ」](https://github.com/HobbyOSs/opennask/wiki/Pass1%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9)という設計で克服可能
 
 * `harib00f` でも同じような問題
 
