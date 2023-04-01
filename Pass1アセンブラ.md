@@ -2,7 +2,9 @@
 
 ### 目的
 - JMPに限らずアセンブラのラベルジャンプの処理を作成するには、その絶対アドレスの計算の前にすべての命令を構文解析しないといけない
-- この問題は"forward reference"として知られ、一般的には[「Pass1アセンブラ」](https://github.com/HobbyOSs/opennask/wiki/Pass1%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9)という設計で克服可能
+- この問題は"forward reference"として知られ、一般的には「Pass1アセンブラ」という設計で克服可能
+
+具体的にはPass1アセンブラでは、最初に機械語のサイズを計算しlocation counterに格納、symbol tableにラベルの絶対アドレスを格納しておくことでPass2での処理につかう。
 
 ### ソフトウェアコンポーネントについて
 
@@ -31,4 +33,4 @@
 - [PASS-1 Of 2-PASS Assembler Explained with Solved Example in Hindi ll Part-2 ll SPOS](https://www.youtube.com/watch?v=_6zLAzSho5Q)
 
 ### 概説
-https://www.youtube.com/watch?v=BUZycVrWPa4
+[Two Pass Assemblers Tutorial](https://www.youtube.com/watch?v=BUZycVrWPa4)
