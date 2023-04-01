@@ -28,6 +28,7 @@ case OPE_JMP:
 https://github.com/hangingman/osask/blob/29d1f0d8cdcd62a0700b4c362705bac025da9a0c/28GO/28GO_K/nask/Nasuka_sub.c#L1794-L1796
 
 * ３日目harib00gにて、以下のようなアセンブラがある
+
 命令と機械語を載せる
 
 ```
