@@ -19,9 +19,7 @@ mod=11: レジスター
 
 * ModR/Mバイトの解釈のしかた
     * [2進数、8進数、10進数、16進数相互変換ツール](https://hogehoge.tk/tool/number.html)
-
-```
-; [xx,xxx,xxx] -> mod,reg&opecode,r/m
+    * `[xx,xxx,xxx] -> mod,reg&opecode,r/m`
 
 ```
 今回はすべて
