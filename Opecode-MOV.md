@@ -4,22 +4,26 @@
 [X86 Opcode and Instruction Reference Home](http://ref.x86asm.net/coder32.html)
 
 * ModR/Mバイトの解釈
-
-[ModR/M](http://www.wdic.org/w/SCI/ModR/M)
-[80x86 Opcodes](https://courses.engr.illinois.edu/ece390/resources/opcodes.html)
+    * 概要説明: [ModR/M](http://www.wdic.org/w/SCI/ModR/M)
 
 * modは、次のようにr/mの用途を切り替える。
+    * ざっくり説明；実際にはもう少し複雑
+    * Intelの本, p.35, 36あたりに記載がある: [IA-32 インテル ® アーキテクチャ ソフトウェア・デベロッパーズ・ マニュアル 中巻 A：命令セット・リファレンス A-M](https://www.intel.co.jp/content/dam/www/public/ijkk/jp/ja/documents/developer/IA32_Arh_Dev_Man_Vol2A_i.pdf)
+
 ```
-mod=00: [レジスター+レジスター]
-mod=01: [レジスター+disp8]
-mod=10: [レジスター+disp16/32]
+mod=00: [レジスター + レジスター]
+mod=01: [レジスター + disp8]
+mod=10: [レジスター + disp16/32]
 mod=11: レジスター
 ```
 
+* ModR/Mバイトの解釈のしかた
+    * [2進数、8進数、10進数、16進数相互変換ツール](https://hogehoge.tk/tool/number.html)
+
 ```
-; ModR/Mバイトの解釈のしかた
 ; [xx,xxx,xxx] -> mod,reg&opecode,r/m
 
+```
 今回はすべて
 ☆ mod=11: レジスター指定
 ☆ r/m=000: AL/AX/EAXを指定されたとCPUに解釈させる
