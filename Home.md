@@ -22,6 +22,7 @@ Welcome to the opennask wiki!
 
 ### x86の仕様
 * [x86 Instruction Prefix Bytes](https://github.com/HobbyOSs/opennask/wiki/x86-Instruction-Prefix-Bytes)
+* [命令セットの一覧と世代](https://github.com/HobbyOSs/opennask/wiki/%E5%91%BD%E4%BB%A4%E3%82%BB%E3%83%83%E3%83%88%E3%81%AE%E4%B8%80%E8%A6%A7%E3%81%A8%E4%B8%96%E4%BB%A3)
 
 ### アセンブラ仕様
 
