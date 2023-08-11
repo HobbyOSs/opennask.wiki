@@ -13,14 +13,15 @@
 
 ## 0x66
 
-* Pentium IIで80386が16bit命令モードとして（リアルモードもしくはプロテクトモード）動き
-32bitレジスタが使われていれば、**Override prefixes(0x66)**が命令の前に付加される。
+* Pentium IIで80386が16bit命令モードとして（リアルモードもしくはプロテクトモード）動く
+* 32bitレジスタが使われていれば、 **Override prefixes(0x66)** が命令の前に付加される。
 
 ## 0x67
 
 * もし、CPUが16bit命令モードとして（プロテクトモードのみ）動き、32bitレジスタが使われていれば
-**Register-size prefix**は無視される。もし、16bit命令が32bit命令モードで現れるのであれば、
-16bitレジスタを選択するために**Register-size prefix**が現れる。
+    * ➔ **Register-size prefix**は無視される。（※naskではこの場合0x67は機械語として付与されない）
+* もし、16bit命令が32bit命令モードで現れるのであれば、
+    * ➔ 16bitレジスタを選択するために**Register-size prefix**が現れる。
 
 逆に、
 
