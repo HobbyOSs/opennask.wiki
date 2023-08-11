@@ -11,9 +11,6 @@ Locreate：再配置のアナグラム
 
 アレ用の何か
 * [アレ用の何か - スタティックライブラリ関数の検出とフック](http://hp.vector.co.jp/authors/VA050396/tech_03.html)
-
-<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161215022206"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161215/20161215022206.png" alt="20161215022206"></a>
-
 * [Introduction to PE/COFF](http://www.snippynotes.com/note/5)
 
 # 考察
