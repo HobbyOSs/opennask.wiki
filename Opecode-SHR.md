@@ -1,4 +1,4 @@
-* [CALL命令（Call Procedure）](https://web.archive.org/web/20200927184401/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/SAL.html)
+* [SAL/SAR/SHL/SHR命令（Shift）](https://web.archive.org/web/20200927184401/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/SAL.html)
 
 
   * SHR
