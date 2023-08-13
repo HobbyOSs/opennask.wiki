@@ -40,8 +40,8 @@ SUB     ECX,1
 * naskを実行すると下記のような挙動になる
 
 ```
-SUB     ECX,128         ; 81 e9 80 00 00 00 00 => SUB r/m32, imm32... r/m32からimm32を引きます
-SUB     ECX,1           ; 83 e9 01             => SUB r/m32, imm8 ... r/m32から符号拡張したimm8を引きます
+SUB     ECX,128         ; 81 e9 80 00 00 00 => SUB r/m32, imm32... r/m32からimm32を引きます
+SUB     ECX,1           ; 83 e9 01          => SUB r/m32, imm8 ... r/m32から符号拡張したimm8を引きます
 ```
 
 ### 考察
