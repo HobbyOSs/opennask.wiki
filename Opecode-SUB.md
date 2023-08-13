@@ -4,7 +4,7 @@
 
 ```
 0x2C ib	SUB AL, imm8		ALからimm8を引きます
-0x2D iw	SUB AX, imm16	AXからimm16を引きます
+0x2D iw	SUB AX, imm16		AXからimm16を引きます
 0x2D id	SUB EAX, imm32	EAXからimm32を引きます
 0x80 /5 ib	SUB r/m8, imm8	r/m8からimm8を引きます
 0x81 /5 iw	SUB r/m16, imm16	r/m16からimm16を引きます
