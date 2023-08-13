@@ -14,6 +14,9 @@
 
 ### JMP命令におけるFARジャンプ
 
+* まず、このJMPのアドレスに「:」を使う謎記法は下記のようなオペランドが使用可能
+    * [JMP命令（Jump）](https://web.archive.org/web/20150104162844/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/JMP.html)
+
 ```
 0xEA cd | JMP ptr16:16 | オペランドで指定されるアドレスに絶対ファージャンプする
 0xEA cp | JMP ptr16:32 | オペランドで指定されるアドレスに絶対ファージャンプする
