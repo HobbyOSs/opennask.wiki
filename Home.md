@@ -28,6 +28,7 @@ Welcome to the opennask wiki!
 
 * [Pass1アセンブラ](https://github.com/HobbyOSs/opennask/wiki/Pass1%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9)
 * [ラベルの判定など](https://github.com/HobbyOSs/opennask/wiki/%E3%83%A9%E3%83%99%E3%83%AB%E3%81%AE%E5%88%A4%E5%AE%9A%E3%81%AA%E3%81%A9)
+* [JMP命令のセグメントとオフセット](https://github.com/HobbyOSs/opennask/wiki/JMP%E5%91%BD%E4%BB%A4%E3%81%AE%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88%E3%81%A8%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88)
 
 ## COFF
 
