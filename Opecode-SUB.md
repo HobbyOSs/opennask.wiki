@@ -1,4 +1,4 @@
-* [SUB命令（Subtract）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/SUB.html)
+* [SUB命令（Subtract）](https://web.archive.org/web/20190611121855/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/SUB.html)
 
 It's a bit troublesome
 
