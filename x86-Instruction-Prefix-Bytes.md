@@ -2,6 +2,7 @@
 
 * 参考: [Google Group - 66H and 67H override prefixes.](https://groups.google.com/forum/#!topic/comp.lang.asm.x86/aBvKeXE3cfA)
 * 参考: [Real Mode](http://wiki.osdev.org/Real_Mode)
+* 参考: [X86-64 Instruction Encoding: Operand-size and address-size override prefix](https://wiki.osdev.org/X86-64_Instruction_Encoding#Operand-size_and_address-size_override_prefix)
 
 さらっと紹介されているけどわからんので、特に `0x66`, `0x67` について
 
