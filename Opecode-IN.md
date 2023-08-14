@@ -1,1 +1,1 @@
-* [IN命令（Input from Port）](http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/IN.html)
+* [IN命令（Input from Port）](https://web.archive.org/web/20200128134146/http://softwaretechnique.jp/OS_Development/Tips/IA32_Instructions/IN.html)
