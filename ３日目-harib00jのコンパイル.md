@@ -28,11 +28,11 @@ _io_hlt:    ; void io_hlt(void);
 
 アセンブラ自体は簡単そうに見えるが、出力する側からすると面倒なことこの上ない。テキストがどのように出力されるか頭出しをすると…
 
-<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161120175714"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161120/20161120175714.png" alt="20161120175714"></a>
+![image](https://github.com/HobbyOSs/opennask/assets/1238507/7ff63fd7-4606-4310-903d-8335821d854f)
 
 | nask                  | 出力されるバイナリ   |
 | --------------------- | ------------------ |
 |`[FORMAT "WCOFF"]`     | 画像のNTヘッダの部分 |
-|`[BITS 32]`            | あんまり意味なし     |
+|`[BITS 32]`            | 32ビットモードで機械語出力する     |
 |`[FILE "naskfunc.nas"]`| セクションヘッダ     |
 
