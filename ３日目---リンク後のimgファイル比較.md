@@ -203,4 +203,4 @@ struct FILEINFO {
 00004670: 0000 0000 0000 0000 0100 0000 0000 0000  ................
 ```
 
-<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202436"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202436.png" alt="20161121202436"></a>
+![image](https://github.com/HobbyOSs/opennask/assets/1238507/ddab4956-1127-43f2-8fb1-a5fdd8548ee5)
