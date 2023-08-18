@@ -51,6 +51,6 @@
 
 * 以下のようなエラーになる。次はruleファイルの修正
 
-<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161107211722"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161107/20161107211722.png" alt="20161107211722"></a>
+![image](https://github.com/HobbyOSs/opennask/assets/1238507/a8896699-2186-456e-8a61-486192ebe2e8)
 
 * `tolset\z_tools\haribote\haribote.rul` に同じようなやつがあるので同様に修正しておく
