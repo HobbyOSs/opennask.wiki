@@ -1,10 +1,9 @@
-### 右が正規なosaskツールで出力したバイナリ
+# ３日目 リンク後のimgファイル比較
 
 - 作業記録のページ
     - 3日目以降、バイナリをリンクする必要があるのだが、その過程で元のosaskと差分があるのでその差を確認している
 
-
-## １箇所目 FAT12の仕様
+## １箇所目 FAT12の仕様による差分
 
 * [[feature/adjust osask style] Fix binary format as same as osask](https://github.com/Hiroyuki-Nagata/opennask/pull/14) で修正
 
