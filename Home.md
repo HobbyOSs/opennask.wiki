@@ -43,7 +43,11 @@ Welcome to the opennask wiki!
 ## COFF
 
 > WCOFFは win32-COFFの略
-> [naskについてのページ](https://web.archive.org/web/20211128211635/http://hrb.osask.jp/wiki/?tools/nask)
+>
+> [naskについてのページ](https://web.archive.org/web/20211128211635/http://hrb.osask.jp/wiki/?tools/nask) より
+>
+
+- ざっくり書くとPEは実行可能なファイルやDLLに使用され、WCOFFはリンク前のコンパイル済みオブジェクトファイルに使用される
 
 * [COFF形式ファイルのいろいろ](COFF%E5%BD%A2%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%81%84%E3%82%8D%E3%81%84%E3%82%8D)
 * [DJGPP COFF Spec](http://www.delorie.com/djgpp/doc/coff/)
