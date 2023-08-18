@@ -5,7 +5,8 @@
 
 ## １箇所目 FAT12の仕様による差分
 
-* [[feature/adjust osask style] Fix binary format as same as osask](https://github.com/Hiroyuki-Nagata/opennask/pull/14) で修正
+- [[feature/adjust osask style] Fix binary format as same as osask](https://github.com/HobbyOSs/opennask/pull/14) で修正
+    - mformatのコマンドラインオプションで必要なボリュームラベル、ボリュームシリアル番号を設定しosaskと合わせている
 
 ![image](https://github.com/HobbyOSs/opennask/assets/1238507/b8246c56-2c0d-4760-9777-ad4bcf051390)
 
