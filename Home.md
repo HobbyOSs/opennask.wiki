@@ -1,7 +1,6 @@
 Welcome to the opennask wiki!
 
-# アセンブラ
-## アセンブラ解析
+# アセンブラ解析
 
 それぞれのアセンブラをアセンブルしていく
 
@@ -26,22 +25,22 @@ Welcome to the opennask wiki!
 * [６日目の解析](%EF%BC%96%E6%97%A5%E7%9B%AE%E3%81%AE%E8%A7%A3%E6%9E%90)
 * [９日目の解析](%EF%BC%99%E6%97%A5%E7%9B%AE%E3%81%AE%E8%A7%A3%E6%9E%90)
 
-## 資料
+# 資料
 
-### x86の仕様
+## x86の仕様
 
 * [x86 Instruction Prefix Bytes](https://github.com/HobbyOSs/opennask/wiki/x86-Instruction-Prefix-Bytes)
 * [命令セットの一覧と世代](https://github.com/HobbyOSs/opennask/wiki/%E5%91%BD%E4%BB%A4%E3%82%BB%E3%83%83%E3%83%88%E3%81%AE%E4%B8%80%E8%A6%A7%E3%81%A8%E4%B8%96%E4%BB%A3)
 * [アセンブラと機械語の対応が分からないよ、でも知りたいよ！のときに読むページ](https://web.archive.org/web/20211127175518/http://hrb.osask.jp/wiki/?faq/asm)
 * [naskについてのページ](https://web.archive.org/web/20211128211635/http://hrb.osask.jp/wiki/?tools/nask)
 
-### 一般的なアセンブラ仕様
+## 一般的なアセンブラ仕様
 
 * [Pass1アセンブラ](https://github.com/HobbyOSs/opennask/wiki/Pass1%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9)
 * [ラベルの判定など](https://github.com/HobbyOSs/opennask/wiki/%E3%83%A9%E3%83%99%E3%83%AB%E3%81%AE%E5%88%A4%E5%AE%9A%E3%81%AA%E3%81%A9)
 * [JMP命令のセグメントとオフセット](https://github.com/HobbyOSs/opennask/wiki/JMP%E5%91%BD%E4%BB%A4%E3%81%AE%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88%E3%81%A8%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88)
 
-### COFF
+## COFF
 
 > WCOFFは win32-COFFの略
 > [naskについてのページ](https://web.archive.org/web/20211128211635/http://hrb.osask.jp/wiki/?tools/nask)
@@ -49,21 +48,21 @@ Welcome to the opennask wiki!
 * [COFF形式ファイルのいろいろ](COFF%E5%BD%A2%E5%BC%8F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%81%84%E3%82%8D%E3%81%84%E3%82%8D)
 * [DJGPP COFF Spec](http://www.delorie.com/djgpp/doc/coff/)
 
-### FAT12
+## FAT12
 
 * [fatlib](https://github.com/HobbyOSs/opennask/wiki/fatlib)
 * [ディスクイメージファイルの作成について FAT12](https://github.com/HobbyOSs/opennask/wiki/%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6---FAT12)
 
-### Osask独自仕様関連
+## Osask独自仕様関連
 
 * [.hrbファイルの構造](https://github.com/HobbyOSs/opennask/wiki/hrb#hrb%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E6%A7%8B%E9%80%A0)
 * [Osaskのメモリマップ](https://github.com/HobbyOSs/opennask/wiki/Osask%E3%81%AE%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%9E%E3%83%83%E3%83%97)
 
-### GUI
+## GUI
 
 * [Microwindowsの実装と評価](http://www.embedded.jp/article/microwindows-2.html)
 
-### 先人のページ
+## 先人のページ
   * [1.NASK環境からの解脱](http://seesaawiki.jp/w/yamaneko1144/d/1.NASK%b4%c4%b6%ad%a4%ab%a4%e9%a4%ce%b2%f2%c3%a6?wiki_id=43738)
   * [Cyber Bird x86　OS自作入門](#cyber-bird-x86os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80)
   * [OSみたいなHello World(自作OS)](#os%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AAhello-world%E8%87%AA%E4%BD%9Cos)
