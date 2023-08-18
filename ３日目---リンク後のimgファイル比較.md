@@ -7,9 +7,9 @@
 * [対象のdiff](http://mergely.com/R63EmhpK/)
 * [[feature/adjust osask style] Fix binary format as same as osask](https://github.com/Hiroyuki-Nagata/opennask/pull/14) で修正
 
-<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202434"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202434.png" alt="20161121202434"></a>
+![image](https://github.com/HobbyOSs/opennask/assets/1238507/b8246c56-2c0d-4760-9777-ad4bcf051390)
 
-[３日目のアセンブラをダンプ（前編）- harib00a](https://github.com/Hiroyuki-Nagata/opennask/wiki/%EF%BC%93%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97%EF%BC%88%E5%89%8D%E7%B7%A8%EF%BC%89#harib00a) に詳細を書きました。
+[３日目のアセンブラをダンプ（前編）- harib00a](https://github.com/HobbyOSs/opennask/wiki/%EF%BC%93%E6%97%A5%E7%9B%AE%E3%81%AE%E3%82%A2%E3%82%BB%E3%83%B3%E3%83%96%E3%83%A9%E3%82%92%E3%83%80%E3%83%B3%E3%83%97%EF%BC%88%E5%89%8D%E7%B7%A8%EF%BC%89#harib00a) に詳細を書きました。
 
 * ボリューム ラベル `HARIBOTEOS` の部分
   * `mformat -l HARIBOTEOS`
