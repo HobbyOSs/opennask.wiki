@@ -54,4 +54,4 @@ $ losetup -d /dev/loop0
 **osaskとの関係**
 
 河合氏は、ここにおいても独自ツールを作っている。
-* [edimgについてのページ](http://hrb.osask.jp/wiki/?tools/edimg)
+* [edimgについてのページ](https://web.archive.org/web/20210919054751/http://hrb.osask.jp/wiki/?tools%2Fedimg)
