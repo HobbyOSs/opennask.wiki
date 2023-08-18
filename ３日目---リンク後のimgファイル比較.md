@@ -4,7 +4,6 @@
 
 ## １箇所目 FAT12の仕様
 
-* [対象のdiff](http://mergely.com/R63EmhpK/)
 * [[feature/adjust osask style] Fix binary format as same as osask](https://github.com/Hiroyuki-Nagata/opennask/pull/14) で修正
 
 ![image](https://github.com/HobbyOSs/opennask/assets/1238507/b8246c56-2c0d-4760-9777-ad4bcf051390)
@@ -36,16 +35,12 @@
 
 ## ２箇所目 リンカが付加するファイル名の違い
 
-* [対象のdiff](http://mergely.com/A41tvCXh/)
+![image](https://github.com/HobbyOSs/opennask/assets/1238507/83103df9-99cf-46e2-bc72-c7bb51b4cb62)
 
-<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161121202435"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161121/20161121202435.png" alt="20161121202435"></a>
-
-`FAT12` の仕様らしい。指し示す場所がずれてる？
-
-[Gaku's Space Wiki - FAT ( File Allocation Table )](http://gaku.s12.xrea.com/wiki/main.cgi?c=g&p=OS%2FFile+System%2FFAT)
-
-* 1byte目は FAT ID で F0 とか F8 とか、続く 2byte は FF である。
-  * 他を直したら直りそうなのでスルー
+- `FAT12` の仕様らしい。指し示す場所がずれてる？
+- [Gaku's Space Wiki - FAT ( File Allocation Table )](http://gaku.s12.xrea.com/wiki/main.cgi?c=g&p=OS%2FFile+System%2FFAT)
+- 1byte目は FAT ID で F0 とか F8 とか、続く 2byte は FF である。
+    - 他を直したら直りそうなのでスルー
 
 ```
 0001000 | f0 ff ff ff 0f 00 00 00 00 00 00 00 00 00 00 00
@@ -93,6 +88,7 @@ struct FILEINFO {
 
 * `haribote.img(正規版)`  
     * さっきのメモリマップの通り、`0x4200`からきれいにバイナリが入っている
+
 ![NASK環境からの解脱 - より](https://cloud.githubusercontent.com/assets/1238507/19854819/6a7e9162-9fb4-11e6-9796-1d4b485a7253.jpg)
 
 ```
