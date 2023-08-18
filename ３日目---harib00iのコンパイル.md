@@ -5,12 +5,14 @@
 * [harib01a.zip](https://trello-attachments.s3.amazonaws.com/5820750c31ee6d42cb756e46/58207577423ecd3f30ebb3fb/fa008b382730e1d4dfb457c028ed8050/harib01a.zip)
 
 * `!cons_nt.bat` をダブルクリック
+
 ![image](https://github.com/HobbyOSs/opennask/assets/1238507/e0f703b5-6eb9-493c-b2e6-1e8fed8cdff0)
 
 * おもむろに `make` を実行
 
 エラーになる。`make.bat`のパス指定がまずい。
-<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161107205539"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161107/20161107205539.png" alt="20161107205539"></a>
+
+![image](https://github.com/HobbyOSs/opennask/assets/1238507/fe028949-d329-4fea-8bec-8470b6e32d51)
 
 * `make.bat` の修正
 
