@@ -38,7 +38,7 @@
 ![image](https://github.com/HobbyOSs/opennask/assets/1238507/83103df9-99cf-46e2-bc72-c7bb51b4cb62)
 
 - `FAT12` の仕様らしい。指し示す場所がずれてる？
-- [Gaku's Space Wiki - FAT ( File Allocation Table )](http://gaku.s12.xrea.com/wiki/main.cgi?c=g&p=OS%2FFile+System%2FFAT)
+- [Gaku's Space Wiki - FAT ( File Allocation Table )](https://web.archive.org/web/20070222093136/http://gaku.s12.xrea.com/wiki/main.cgi?c=g&p=OS%2FFile+System%2FFAT)
 - 1byte目は FAT ID で F0 とか F8 とか、続く 2byte は FF である。
     - 他を直したら直りそうなのでスルー
 
