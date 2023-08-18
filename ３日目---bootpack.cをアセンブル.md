@@ -13,9 +13,7 @@
 
 ## 差異のある箇所
 
-* [対象のdiff](http://mergely.com/R63EmhpK/)
-
-<a href="http://f.hatena.ne.jp/panzer-jagdironscrap1/20161123001256"><img src="http://img.f.hatena.ne.jp/images/fotolife/p/panzer-jagdironscrap1/20161123/20161123001256.png" alt="20161123001256"></a>
+![image](https://github.com/HobbyOSs/opennask/assets/1238507/4ea21bda-d3f1-48c4-86b0-5052ae4edea3)
 
 ### bootpack.c
 
