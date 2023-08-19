@@ -12,5 +12,6 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
 ## osask(nask)でのWCOFF
 
 * このあたりに実際の処理の記述がある
-https://github.com/hangingman/osask/blob/29d1f0d8cdcd62a0700b4c362705bac025da9a0c/28GO/28GO_K/nask/Nasuka_sub.c#L2547-L2593
+    * https://github.com/hangingman/osask/blob/29d1f0d8cdcd62a0700b4c362705bac025da9a0c/28GO/28GO_K/nask/Nasuka_sub.c#L2547-L2593
 
+ヘッダ部分は140byte固定のようだ
