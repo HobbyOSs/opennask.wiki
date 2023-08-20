@@ -7,9 +7,9 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
 * [アレ用の何か - スタティックライブラリ関数の検出とフック](http://hp.vector.co.jp/authors/VA050396/tech_03.html)
 * [Introduction to PE/COFF](https://web.archive.org/web/20180228214413/http://www.snippynotes.com:80/note/5)
 
-## 
-
 ## osask(nask)でのWCOFF
+
+### nask内部処理
 
 このあたりに実際の処理の記述がある
     
@@ -18,3 +18,13 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
 
 ボディ部分の出力
 * https://github.com/hangingman/osask/blob/29d1f0d8cdcd62a0700b4c362705bac025da9a0c/28GO/28GO_K/nask/Nasuka_sub.c#L2661-L2836
+
+### sectionに設定されているもの
+
+- .text 
+    - セクションデータのサイズ
+    - EXTERNで宣言されたシンボルのリストのサイズ
+- .data
+    - 空?
+- .bss
+    - GLOBALで宣言されたシンボルのリストのサイズ
