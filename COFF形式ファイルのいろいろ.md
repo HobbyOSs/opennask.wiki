@@ -32,4 +32,4 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
 - 36byte: 普通のシンボルテーブル: .data
 - 36byte: 普通のシンボルテーブル: .bss
 - 36byte: シンボルテーブル: [COFF: Symbol Table](http://www.delorie.com/djgpp/doc/coff/symtab.html)
-- 可変長: StringTable
+- 可変長: ストリングテーブル: [COFF: String Table](http://www.delorie.com/djgpp/doc/coff/strtab.html)
