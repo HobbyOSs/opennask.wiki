@@ -28,8 +28,8 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
     - .text 
     - .data
     - .bss
-- 可変長: アセンブラの機械語
-- 36byte: PE auxiliary format 4: ファイル名
+- 可変長: セクションデータ: アセンブラの機械語を含む https://www.delorie.com/djgpp/doc/coff/
+- 36byte: PE auxiliary format 4: ファイル名を含む [PE auxiliary format 4](https://coffi.readthedocs.io/en/latest/struct_c_o_f_f_i_1_1auxiliary__symbol__record__4.html)
 - 36byte: 普通のシンボルテーブル: .text
 - 36byte: 普通のシンボルテーブル: .data
 - 36byte: 普通のシンボルテーブル: .bss
