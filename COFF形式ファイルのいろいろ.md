@@ -26,7 +26,7 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
     - .text 
     - .data
     - .bss
-- 141~?byte: アセンブラの機械語
+- 可変長: アセンブラの機械語
 - 36byte: PE auxiliary format 4: ファイル名
 - 36byte: 普通のシンボルテーブル: .text
 
