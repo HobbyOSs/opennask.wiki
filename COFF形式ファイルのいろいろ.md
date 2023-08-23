@@ -19,13 +19,14 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
 ボディ部分の出力
 * https://github.com/hangingman/osask/blob/29d1f0d8cdcd62a0700b4c362705bac025da9a0c/28GO/28GO_K/nask/Nasuka_sub.c#L2661-L2836
 
-### sectionに設定されているもの
+### WCOFFの中身
 
-- .text 
-    - セクションデータのサイズ
-    - EXTERNで宣言されたシンボルのリストのサイズ
-- .data
-    - 空?
-- .bss
-    - アセンブラの機械語
-    - GLOBALで宣言されたシンボルのリストのサイズ
+- 0 ~ 20byte: COFFのヘッダー
+- 21 ~ 140byte: section table
+    - .text 
+    - .data
+    - .bss
+- 141~?byte: アセンブラの機械語
+- 36byte: PE auxiliary format 4: ファイル名
+- 36byte: 普通のシンボルテーブル: .text
+
