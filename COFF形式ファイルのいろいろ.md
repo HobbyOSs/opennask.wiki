@@ -2,6 +2,8 @@
 
 Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわかるもの
 
+* [DJGPP COFF Spec](https://www.delorie.com/djgpp/doc/coff/)
+
 * [Microsoft Portable Executable and Common Object File Format Specification](http://www.skyfree.org/linux/references/coff.pdf)
 * [Locreate: An Anagram for Relocate](http://www.uninformed.org/?v=6&a=3&t=pdf)
 * [アレ用の何か - スタティックライブラリ関数の検出とフック](http://hp.vector.co.jp/authors/VA050396/tech_03.html)
