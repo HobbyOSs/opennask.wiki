@@ -35,9 +35,9 @@ MOV EAX, 0x12345678    ; これは32bitサイズなのでオペランドサイ�
 ## 0x67
 
 * もし、CPUが16bit命令モードとして（プロテクトモードのみ）動き、32bitレジスタが使われていれば
-    * ➔ **Register-size prefix**は無視される。（※naskではこの場合0x67は機械語として付与されない）
+    * ➔ **Operand-size prefix**は無視される。（※naskではこの場合0x67は機械語として付与されない）
 * もし、16bit命令が32bit命令モードで現れるのであれば、
-    * ➔ 16bitレジスタを選択するために**Register-size prefix**が現れる。
+    * ➔ 16bitレジスタを選択するために**Operand-size prefix**が現れる。
 
 ## 0x66
 
