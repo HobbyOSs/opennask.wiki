@@ -24,11 +24,12 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
 ### WCOFFの中身
 
 - 0 ~ 20byte: COFFのヘッダー
-- 21 ~ 140byte: section table
-    - .text 
+- 21 ~ 可変長: section table
+    - .text
+        - rawData: アセンブラの機械語を含む https://www.delorie.com/djgpp/doc/coff/
+        - relocations: 
     - .data
     - .bss
-- 可変長: セクションデータ: アセンブラの機械語を含む https://www.delorie.com/djgpp/doc/coff/
 - 36byte: PE auxiliary format 4: ファイル名を含む [PE auxiliary format 4](https://coffi.readthedocs.io/en/latest/struct_c_o_f_f_i_1_1auxiliary__symbol__record__4.html)
 - 36byte: 普通のシンボルテーブル: .text
 - 36byte: 普通のシンボルテーブル: .data
