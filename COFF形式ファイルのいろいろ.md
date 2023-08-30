@@ -37,7 +37,7 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
 - 36byte: シンボルテーブル: [COFF: Symbol Table](http://www.delorie.com/djgpp/doc/coff/symtab.html)
 - 可変長: ストリングテーブル: [COFF: String Table](http://www.delorie.com/djgpp/doc/coff/strtab.html)
 
-### naskのシンボルの挙動
+### naskのEXTERNシンボルの挙動
 
 https://github.com/HobbyOSs/opennask/wiki/Opecode-CALL
 
