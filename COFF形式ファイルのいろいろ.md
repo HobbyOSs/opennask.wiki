@@ -67,7 +67,7 @@ xxx:
 
 ```nasm
 		GLOBAL	_asm_inthandler27
-		;EXTERN	_inthandler27
+		;EXTERN	_inthandler27 コメントアウト
 
 [SECTION .text]
 
