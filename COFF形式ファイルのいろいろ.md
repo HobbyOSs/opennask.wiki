@@ -27,7 +27,7 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
 - 21 ~ 可変長: section table
     - .text
         - rawData: アセンブラの機械語を含む https://www.delorie.com/djgpp/doc/coff/
-        - relocations: 
+        - relocations: Relocation Directives https://www.delorie.com/djgpp/doc/coff/reloc.html
     - .data
     - .bss
 - 36byte: PE auxiliary format 4: ファイル名を含む [PE auxiliary format 4](https://coffi.readthedocs.io/en/latest/struct_c_o_f_f_i_1_1auxiliary__symbol__record__4.html)
