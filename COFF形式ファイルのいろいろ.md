@@ -62,3 +62,22 @@ xxx:
     16 00000001 90                                              NOP
     17 00000002 E8 [00000000]                                   CALL    _inthandler27
 ```
+
+- EXTERNで宣言されていないシンボルをCALLで使うと構文エラーになる
+
+```nasm
+		GLOBAL	_asm_inthandler27
+		;EXTERN	_inthandler27
+
+[SECTION .text]
+
+_asm_inthandler27:
+                NOP
+                NOP
+		CALL	_inthandler27
+```
+
+```shell
+$ nask test.nas test.img test.lis
+NASK : 1 errors.
+```
