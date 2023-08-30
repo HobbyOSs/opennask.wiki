@@ -52,3 +52,13 @@ xxx:
 xxx:
     JMP    _inthandler27
 ```
+
+- raw dataの開始をindex=0とすると、_inthandler21というシンボルの開始位置がrelocationのr_vaddr(virtual address)となる
+- 下記の例の場合_inthandler27のvirtual addressは3となる(NOP, NOP, CALLのオペコードE8で3byte先にあって0-indexedなので3)
+
+```nasm
+    14 00000000                                 _asm_inthandler27:
+    15 00000000 90                                              NOP
+    16 00000001 90                                              NOP
+    17 00000002 E8 [00000000]                                   CALL    _inthandler27
+```
