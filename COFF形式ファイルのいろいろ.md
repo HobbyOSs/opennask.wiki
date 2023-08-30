@@ -36,3 +36,19 @@ Microsoft PE形式ファイルおよびCOFF形式ファイルの仕様がわか�
 - 36byte: 普通のシンボルテーブル: .bss
 - 36byte: シンボルテーブル: [COFF: Symbol Table](http://www.delorie.com/djgpp/doc/coff/symtab.html)
 - 可変長: ストリングテーブル: [COFF: String Table](http://www.delorie.com/djgpp/doc/coff/strtab.html)
+
+### naskのシンボルの挙動
+
+https://github.com/HobbyOSs/opennask/wiki/Opecode-CALL
+
+- 下記のようなアセンブラを書くと、coffのrelocationに_inthandler27のエントリーが設定される
+
+```nasm
+EXTERN  _inthandler21
+
+xxx:
+    CALL    _inthandler27
+
+xxx:
+    JMP    _inthandler27
+```
